@@ -1,6 +1,6 @@
 {
   "title": "Sacramento Kings YouTube Videos",
-  "updatedAt": "2026-12-05T07:34:18.146018+00:00",
+  "updatedAt": "2026-12-05T20:22:27.517857+00:00",
   "source": "YouTube Data API v3",
   "searches": [
     "Sacramento Kings",
@@ -12,6 +12,282 @@
   ],
   "count": 100,
   "videos": [
+    {
+      "id": "dsZxSTUyr08",
+      "title": "BREAKING: MALIK MONK REFUSED TO PLAY! SACRAMENTO KINGS DRAMA JUST GOT WORSE!",
+      "description": "NBA #MalikMonk #SacramentoKings Malik Monk REFUSES TO PLAY?! The Sacramento Kings drama just took another shocking ...",
+      "channelTitle": "Hoops Voltage NBA",
+      "publishedAt": "2026-12-05T20:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/dsZxSTUyr08/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=dsZxSTUyr08",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/dsZxSTUyr08",
+      "source": "YouTube"
+    },
+    {
+      "id": "c0u-tg-pXXc",
+      "title": "Philadelphia 76ers vs Sacramento Kings Full Game Highlights – December 6 , 2026 | NBA Season ps4",
+      "description": "nbahighlights #nba #gametimehighlights.",
+      "channelTitle": "NBA GAME 999",
+      "publishedAt": "2026-12-05T19:33:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/c0u-tg-pXXc/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=c0u-tg-pXXc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/c0u-tg-pXXc",
+      "source": "YouTube"
+    },
+    {
+      "id": "Q72uEo7bi0E",
+      "title": "Philadelphia 76ers vs Sacramento Kings Full Game Highlights – December 6 , 2026 | NBA Season",
+      "description": "nbahighlights #nba #gametimehighlights.",
+      "channelTitle": "NBA GAME 999",
+      "publishedAt": "2026-12-05T19:31:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q72uEo7bi0E/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=Q72uEo7bi0E",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Q72uEo7bi0E",
+      "source": "YouTube"
+    },
+    {
+      "id": "7RWBQtwFZ7M",
+      "title": "#Shorts Denver Nuggets vs Sacramento Kings Prediction - Dec 06, 2026",
+      "description": "Denver Nuggets vs Sacramento Kings on Dec 06, 2026 — AI-powered score prediction and betting pick. Model prediction: ...",
+      "channelTitle": "Odds Insights",
+      "publishedAt": "2026-12-05T18:28:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/7RWBQtwFZ7M/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=7RWBQtwFZ7M",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/7RWBQtwFZ7M",
+      "source": "YouTube"
+    },
+    {
+      "id": "RxHXP-mggU4",
+      "title": "Kings injury report vs Nuggets: LaVine out, 2 listed",
+      "description": "Sacramento Kings vs Nuggets injury report & lineup news: ...",
+      "channelTitle": "Kings Nightly",
+      "publishedAt": "2026-12-05T18:21:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/RxHXP-mggU4/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=RxHXP-mggU4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RxHXP-mggU4",
+      "source": "YouTube"
+    },
+    {
+      "id": "9E-L5fHf_Lw",
+      "title": "NBA 2K27 MyCareer ROOKIE YEAR SACRAMENTO KINGS NBA CUP Ep.30",
+      "description": "KH Taking SACRAMENTO KINGS through the NBA CUP.",
+      "channelTitle": "DA55MASERATI",
+      "publishedAt": "2026-12-05T18:16:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/9E-L5fHf_Lw/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=9E-L5fHf_Lw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/9E-L5fHf_Lw",
+      "source": "YouTube"
+    },
+    {
+      "id": "Z3eXxKLXlGk",
+      "title": "Can anyone save the Kings? #sacramento #kings #sacramentokings #sacramentoca #nba2k #nbashorts #nba",
+      "description": "",
+      "channelTitle": "Hamilton Hoops",
+      "publishedAt": "2026-12-05T16:50:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z3eXxKLXlGk/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=Z3eXxKLXlGk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Z3eXxKLXlGk",
+      "source": "YouTube"
+    },
+    {
+      "id": "2NQ-zDvraLE",
+      "title": "LAKERS KEEGAN MURRAY TRADE BEST KINGS TRADE OPTION?!",
+      "description": "Lakers Trade with the Sacramento Kings for Keegan Murray might be the best Lakers News of a player they can land from them.",
+      "channelTitle": "As It Stands Lakers",
+      "publishedAt": "2026-12-05T16:30:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/2NQ-zDvraLE/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=2NQ-zDvraLE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2NQ-zDvraLE",
+      "source": "YouTube"
+    },
+    {
+      "id": "eScUXWjIJdg",
+      "title": "Why the Sacramento Kings Fired Doug Christie",
+      "description": "The Sacramento Kings fired head coach Doug Christie on Thursday amid an NBA-worst 2-19 start to the season. Christie finished ...",
+      "channelTitle": "Foam Finga",
+      "publishedAt": "2026-12-05T16:03:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/eScUXWjIJdg/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=eScUXWjIJdg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eScUXWjIJdg",
+      "source": "YouTube"
+    },
+    {
+      "id": "hf-DsxSjfpI",
+      "title": "Paul Pierce 13 Points vs Sacramento Kings (12/28/2008) *And1 Jumpshot &amp; And1 Layup*",
+      "description": "Paul Pierce 13 Points & 5 Assists. (FG 3-11 | 3PT 1-4 | FT 6-8) Celtics 108 Kings 63 on December 28, 2008.",
+      "channelTitle": "The-Truth : Apex Highlights",
+      "publishedAt": "2026-12-05T15:03:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/hf-DsxSjfpI/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=hf-DsxSjfpI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/hf-DsxSjfpI",
+      "source": "YouTube"
+    },
+    {
+      "id": "oD0wD6P-uf8",
+      "title": "Malik Monk Refused to Check In: Kings GM Scott Perry Says &#39;That&#39;s Your Job. Period.&#39;",
+      "description": "Malik Monk refused to check in for the Sacramento Kings — and general manager Scott Perry answered with the quote every ...",
+      "channelTitle": "US TrendWatch",
+      "publishedAt": "2026-12-05T14:33:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/oD0wD6P-uf8/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=oD0wD6P-uf8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/oD0wD6P-uf8",
+      "source": "YouTube"
+    },
+    {
+      "id": "bXCPNNLXoFE",
+      "title": "Malik Monk Tolak Masuk Lapangan, Kenapa Kings Kasih Denda?",
+      "description": "Doug Christie manggil Malik Monk buat masuk di kuarter kedua lawan Pelicans. Monk menolak. Menurut Monk, pergelangan ...",
+      "channelTitle": "EWWNBREW",
+      "publishedAt": "2026-12-05T14:17:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/bXCPNNLXoFE/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=bXCPNNLXoFE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/bXCPNNLXoFE",
+      "source": "YouTube"
+    },
+    {
+      "id": "0ur6CDC8O8o",
+      "title": "Sacramento Kings 2026-27: Every Player&#39;s Salary Revealed!",
+      "description": "Big money is on the books in Sacramento! The Sacramento Kings have committed significant money to their roster for the 2026-27 ...",
+      "channelTitle": "American Sports",
+      "publishedAt": "2026-12-05T14:01:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/0ur6CDC8O8o/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=0ur6CDC8O8o",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0ur6CDC8O8o",
+      "source": "YouTube"
+    },
+    {
+      "id": "XMIjiOxlbJE",
+      "title": "The Worst Team in NBA History",
+      "description": "Go to https://link.prizepicks.com/LME0/mikerophone and use Promo Code \"Mikerophone\" to get $50 if you win when you make a ...",
+      "channelTitle": "TheFlightMike",
+      "publishedAt": "2026-12-05T14:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/XMIjiOxlbJE/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=XMIjiOxlbJE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/XMIjiOxlbJE",
+      "source": "YouTube"
+    },
+    {
+      "id": "WUheLwnVx7s",
+      "title": "JASON WILLIAMS WAS THE MOST UNDERRATED PASSER EVER 😳",
+      "description": "White Chocolate was DIFFERENT. Jason Williams' Sacramento Kings passing reel: the blind pass, the behind-the-back ...",
+      "channelTitle": "Purple & Gold Takes",
+      "publishedAt": "2026-12-05T13:22:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/WUheLwnVx7s/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=WUheLwnVx7s",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/WUheLwnVx7s",
+      "source": "YouTube"
+    },
+    {
+      "id": "Ut2XxgIhe5Y",
+      "title": "BREAKING: SACRAMENTO IS IN COMPLETE CHAOS!",
+      "description": "BREAKING: SACRAMENTO IS IN COMPLETE CHAOS! #SacramentoKings #MalikMonk #NBABreakingNews #NBA The ...",
+      "channelTitle": "NBA CLUTCH",
+      "publishedAt": "2026-12-05T13:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ut2XxgIhe5Y/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=Ut2XxgIhe5Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Ut2XxgIhe5Y",
+      "source": "YouTube"
+    },
+    {
+      "id": "tNfoH8lghqM",
+      "title": "3 Ruthless Moves The Kings Made After Malik Monk Refused To Play!#nba #basketball",
+      "description": "Nobody realized that right after Malik Monk flat-out refused to enter the game, the Sacramento Kings made three ruthless ...",
+      "channelTitle": "Front Row Central",
+      "publishedAt": "2026-12-05T12:56:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/tNfoH8lghqM/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=tNfoH8lghqM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/tNfoH8lghqM",
+      "source": "YouTube"
+    },
+    {
+      "id": "gxYkAO6mSUY",
+      "title": "Sac Kings Fire Sale Trade Ideas! #nba #domantassabonis #sacramentokings #nassthepod #shorts",
+      "description": "",
+      "channelTitle": "Nasser Kiragga",
+      "publishedAt": "2026-12-05T12:47:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/gxYkAO6mSUY/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=gxYkAO6mSUY",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/gxYkAO6mSUY",
+      "source": "YouTube"
+    },
+    {
+      "id": "yGTDB7N2dIk",
+      "title": "Kings fire Doug Christie after the NBA&#39;s worst start",
+      "description": "US: Kings fire head coach Doug Christie, Mike Woodson interim coach, ESPN Sources: CBS Sports, ESPN, Yahoo Sports This ...",
+      "channelTitle": "Super Intelligence News",
+      "publishedAt": "2026-12-05T12:02:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/yGTDB7N2dIk/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=yGTDB7N2dIk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/yGTDB7N2dIk",
+      "source": "YouTube"
+    },
+    {
+      "id": "ihzVWNvjmws",
+      "title": "Sacramento Kings or Los Angeles Lakers, don&#39;t scroll till you pick 👀",
+      "description": "Would You Rather, Basketball Teams 1 Sacramento Kings (NBA · United States) vs Los Angeles Lakers (NBA · United States) 2 ...",
+      "channelTitle": "ScoreOpenNets",
+      "publishedAt": "2026-12-05T11:12:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/ihzVWNvjmws/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=ihzVWNvjmws",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ihzVWNvjmws",
+      "source": "YouTube"
+    },
+    {
+      "id": "15Sk5ld4O_c",
+      "title": "NBA BREAKING NEWS! Curry Return, Malik Monk Trade Drama &amp; HUGE NBA Updates!",
+      "description": "NBA BREAKING NEWS! The latest NBA stories are heating up! Today's NBA news roundup covers some of the biggest talking ...",
+      "channelTitle": "Statesidex",
+      "publishedAt": "2026-12-05T11:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/15Sk5ld4O_c/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=15Sk5ld4O_c",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/15Sk5ld4O_c",
+      "source": "YouTube"
+    },
+    {
+      "id": "hdLd7vWV0vo",
+      "title": "Sacramento Kings Fire Doug Christie After 2-19 Start",
+      "description": "The Sacramento Kings have fired head coach Doug Christie after a 2-19 start to the 2026-27 NBA season, the worst record in the ...",
+      "channelTitle": "Mind It Please",
+      "publishedAt": "2026-12-05T08:23:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/hdLd7vWV0vo/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=hdLd7vWV0vo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/hdLd7vWV0vo",
+      "source": "YouTube"
+    },
+    {
+      "id": "CLivK2vUiTU",
+      "title": "Bright Spots For The Worst NBA Teams | Dejounte Murray Trade Reaction | The Kings Fire Doug Christie",
+      "description": "Dan and Grant shine a spotlight on reasons to be hopeful for and watch the NBA's worst teams. Along the way, they also get into ...",
+      "channelTitle": "Hardwood Knocks",
+      "publishedAt": "2026-12-05T07:56:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/CLivK2vUiTU/hqdefault.jpg",
+      "category": "Fan Reactions",
+      "url": "https://www.youtube.com/watch?v=CLivK2vUiTU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CLivK2vUiTU",
+      "source": "YouTube"
+    },
     {
       "id": "CRveuuuvIvM",
       "title": "Klay Thompson Just Passed Ray Allen! 🔥 NBA 3-Point Kings#nba#nbashorts #basketball#lakers#viralvideo",
@@ -34,6 +310,18 @@
       "category": "Kings",
       "url": "https://www.youtube.com/watch?v=oF2ZnwnQsZQ",
       "embedUrl": "https://www.youtube-nocookie.com/embed/oF2ZnwnQsZQ",
+      "source": "YouTube"
+    },
+    {
+      "id": "sCzHEouTeTA",
+      "title": "How can Kings spark turnaround amid NBA-worst season start? | NBC Sports CA",
+      "description": "NBC Sports California's Deuce Mason discusses how the Sacramento Kings can salvage their 2026-27 NBA season after firing ...",
+      "channelTitle": "NBC Sports Bay Area & California",
+      "publishedAt": "2026-12-05T04:07:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/sCzHEouTeTA/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=sCzHEouTeTA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sCzHEouTeTA",
       "source": "YouTube"
     },
     {
@@ -277,39 +565,15 @@
       "source": "YouTube"
     },
     {
-      "id": "TX8BK5XconA",
-      "title": "How the Sacramento Kings Destroyed the Beam Team",
-      "description": "Remember when everybody was rooting for Sacramento to light the beam? In 2023, the Sacramento Kings ended a 16-season ...",
-      "channelTitle": "TheyknowSims",
-      "publishedAt": "2026-12-04T23:40:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/TX8BK5XconA/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=TX8BK5XconA",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/TX8BK5XconA",
-      "source": "YouTube"
-    },
-    {
       "id": "cfISZtaLOeM",
       "title": "Phoenix Suns vs Sacramento Kings highlights 1 -Out and About with D&#39;Angelo",
       "description": "Phoenix Suns vs Sacramento Kings highlights 1 -Out and About with D'Angelo.",
       "channelTitle": "Dewitt McIntosh",
       "publishedAt": "2026-12-04T23:37:08Z",
       "thumbnail": "https://i.ytimg.com/vi/cfISZtaLOeM/hqdefault.jpg",
-      "category": "Kings",
+      "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=cfISZtaLOeM",
       "embedUrl": "https://www.youtube-nocookie.com/embed/cfISZtaLOeM",
-      "source": "YouTube"
-    },
-    {
-      "id": "Mi5Ajc2RsU4",
-      "title": "Brenden Nunes breaks down his takeaways from the Sacramento Kings first practice under Mike Woodson",
-      "description": "Brenden Nunes joined The Drive Guys after attending the Sacramento Kings first practice under new interim head coach Mike ...",
-      "channelTitle": "Sactown Sports 1140",
-      "publishedAt": "2026-12-04T23:37:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/Mi5Ajc2RsU4/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=Mi5Ajc2RsU4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Mi5Ajc2RsU4",
       "source": "YouTube"
     },
     {
@@ -319,33 +583,9 @@
       "channelTitle": "Beyond the Arc News",
       "publishedAt": "2026-12-04T23:34:26Z",
       "thumbnail": "https://i.ytimg.com/vi/9DnQCa2XvPQ/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=9DnQCa2XvPQ",
       "embedUrl": "https://www.youtube-nocookie.com/embed/9DnQCa2XvPQ",
-      "source": "YouTube"
-    },
-    {
-      "id": "HMPOqSp5St0",
-      "title": "Mike Woodson on taking over as Sacramento Kings interim head coach after the firing of Doug Christie",
-      "description": "Kings interim head coach Mike Woodson talks about the challenge of taking over a 2-19 Sacramento team, his approach to the ...",
-      "channelTitle": "KCRA 3",
-      "publishedAt": "2026-12-04T23:28:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/HMPOqSp5St0/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=HMPOqSp5St0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/HMPOqSp5St0",
-      "source": "YouTube"
-    },
-    {
-      "id": "IHP5RpJoBc8",
-      "title": "Sacramento Kings Need a Tougher, Hungrier Identity #shorts",
-      "description": "The Kings have cycled through coaches, but the bigger need is clear: hungry, fierce competitors who bring fight and personality to ...",
-      "channelTitle": "Life After Sports 23 ",
-      "publishedAt": "2026-12-04T23:01:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/IHP5RpJoBc8/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=IHP5RpJoBc8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/IHP5RpJoBc8",
       "source": "YouTube"
     },
     {
@@ -355,33 +595,9 @@
       "channelTitle": "Star Tales Revealed",
       "publishedAt": "2026-12-04T23:00:17Z",
       "thumbnail": "https://i.ytimg.com/vi/TqJ2z5CRjb8/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=TqJ2z5CRjb8",
       "embedUrl": "https://www.youtube-nocookie.com/embed/TqJ2z5CRjb8",
-      "source": "YouTube"
-    },
-    {
-      "id": "z7hCoqtUFDU",
-      "title": "New Interim HC Mike Woodson Trying To Get Kings To Play Hard For 48 Minutes",
-      "description": "\"I got to get these guys to understand it's okay to win and get them out of this mode of it's okay to play 30 minutes and not play 48 ...",
-      "channelTitle": "Sactown Sports 1140",
-      "publishedAt": "2026-12-04T22:58:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/z7hCoqtUFDU/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=z7hCoqtUFDU",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/z7hCoqtUFDU",
-      "source": "YouTube"
-    },
-    {
-      "id": "Cu3_duUABW4",
-      "title": "Sacramento Kings might need to sell the team.... #nba #shorts #basketball #sacramentokings #sports",
-      "description": "",
-      "channelTitle": "Alexthesportsguy",
-      "publishedAt": "2026-12-04T22:53:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/Cu3_duUABW4/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=Cu3_duUABW4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Cu3_duUABW4",
       "source": "YouTube"
     },
     {
@@ -394,30 +610,6 @@
       "category": "News",
       "url": "https://www.youtube.com/watch?v=2fc-WwOha0U",
       "embedUrl": "https://www.youtube-nocookie.com/embed/2fc-WwOha0U",
-      "source": "YouTube"
-    },
-    {
-      "id": "SLo6yTH1AEw",
-      "title": "Sacramento Kings Fans Are Fed Up With The Front Office",
-      "description": "Thank you for watching. Please subscribe and hit the thumbs up. Kyle Madson is in for D-Lo discussing the latest Kings drama ...",
-      "channelTitle": "ESPN 1320 - Sacramento's Sports Leader",
-      "publishedAt": "2026-12-04T22:44:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/SLo6yTH1AEw/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=SLo6yTH1AEw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/SLo6yTH1AEw",
-      "source": "YouTube"
-    },
-    {
-      "id": "4f6wMLgjIhw",
-      "title": "Sacramento Kings new head coach?",
-      "description": "Robert Pattinson would save the Sacramento Kings #kings #sacramentokings #nbatwitter #nbamemes #nba.",
-      "channelTitle": "Jona | Elite Ball Knowledge",
-      "publishedAt": "2026-12-04T22:39:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/4f6wMLgjIhw/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=4f6wMLgjIhw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/4f6wMLgjIhw",
       "source": "YouTube"
     },
     {
@@ -445,30 +637,6 @@
       "source": "YouTube"
     },
     {
-      "id": "5oCYNmRJ5Wk",
-      "title": "Malik Monk explains why he refused to enter game, reacts to Doug Christie firing",
-      "description": "Malik Monk spoke to the media at Kings practice following the firing of Doug Christie. Monk confirmed the ESPN report that he ...",
-      "channelTitle": "Deuce & Mo: Talking Kings, NBA & WNBA",
-      "publishedAt": "2026-12-04T22:23:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/5oCYNmRJ5Wk/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=5oCYNmRJ5Wk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/5oCYNmRJ5Wk",
-      "source": "YouTube"
-    },
-    {
-      "id": "F4heoMUeTzY",
-      "title": "New Kings interim HC Mike Woodson explains what changes he&#39;s attempting to make with Kings",
-      "description": "Sacramento Kings new interim head coach Mike Woodson spoke with reporters following Friday's practice. He discussed the firing ...",
-      "channelTitle": "Sactown Sports 1140",
-      "publishedAt": "2026-12-04T21:43:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/F4heoMUeTzY/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=F4heoMUeTzY",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/F4heoMUeTzY",
-      "source": "YouTube"
-    },
-    {
       "id": "o6IyFTnDbbU",
       "title": "AD  After Doug Christie: Malik Monk Speaks About the Firing of Christie and His Own Issues",
       "description": "DIGITALIZED EDITORIALS .PUBLIC RECORD – 30 – ✍️ Tony ‌Ray‌ ‌Harvey‌ ‌|‌ Public Information Officer ...",
@@ -481,25 +649,13 @@
       "source": "YouTube"
     },
     {
-      "id": "LdWHXDmfCTc",
-      "title": "The Kings are PURE POVERTY😭😭😭",
-      "description": "The Kings are PURE POVERTY       Twitch: WoodyDigitalz - #woodydigitalz #dariusacuffjr #sacramentokings #fyp #nba.",
-      "channelTitle": "WoodyDigitalz",
-      "publishedAt": "2026-12-04T21:30:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/LdWHXDmfCTc/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=LdWHXDmfCTc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/LdWHXDmfCTc",
-      "source": "YouTube"
-    },
-    {
       "id": "4xf_1_6G-Bk",
       "title": "The Sacramento Kings Should Send Malik Monk Home If They Care About Culture",
       "description": "Subscribe for the latest Sacramentos sports news & videos!! Listen live: https://www.audacy.com/espn1320/listen Visit our website: ...",
       "channelTitle": "ESPN 1320 - Sacramento's Sports Leader",
       "publishedAt": "2026-12-04T21:09:12Z",
       "thumbnail": "https://i.ytimg.com/vi/4xf_1_6G-Bk/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=4xf_1_6G-Bk",
       "embedUrl": "https://www.youtube-nocookie.com/embed/4xf_1_6G-Bk",
       "source": "YouTube"
@@ -541,15 +697,27 @@
       "source": "YouTube"
     },
     {
-      "id": "_F4wLzZt1Zg",
-      "title": "SACRAMENTO KINGS IN CHAOS… Is the Locker Room Falling Apart?",
-      "description": "The Sacramento Kings are in crisis. After a disastrous 2–19 start, the franchise has fired head coach Doug Christie and appointed ...",
-      "channelTitle": "Dark Dossier",
-      "publishedAt": "2026-12-04T18:34:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/_F4wLzZt1Zg/hqdefault.jpg",
+      "id": "VMtbfb98L94",
+      "title": "Wild goalie Jesper Wallstedt scores into an empty net to seal a 5-3 win over the Kings #Shorts",
+      "description": "Minnesota Wild goalie Jesper Wallstedt shot the puck the length of the ice into an empty net to seal a 5-3 win over the Kings, the ...",
+      "channelTitle": "Sportify IQ",
+      "publishedAt": "2026-12-04T20:07:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/VMtbfb98L94/hqdefault.jpg",
       "category": "News",
-      "url": "https://www.youtube.com/watch?v=_F4wLzZt1Zg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/_F4wLzZt1Zg",
+      "url": "https://www.youtube.com/watch?v=VMtbfb98L94",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VMtbfb98L94",
+      "source": "YouTube"
+    },
+    {
+      "id": "8GdO5AA6GIo",
+      "title": "NBA Teams that Almost Relocated: #nba",
+      "description": "There are a few NBA franchises that came extremely close to relocating, and had these relocations gone through, the entire ...",
+      "channelTitle": "Rebound Rewind",
+      "publishedAt": "2026-12-04T19:48:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/8GdO5AA6GIo/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=8GdO5AA6GIo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/8GdO5AA6GIo",
       "source": "YouTube"
     },
     {
@@ -565,54 +733,6 @@
       "source": "YouTube"
     },
     {
-      "id": "Rh9h5ZKeQP4",
-      "title": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
-      "description": "Kings fire Doug Christie after NBA-worst 2-19 start to season Faceless NBA stats — original motion graphics, no game footage.",
-      "channelTitle": "Statline",
-      "publishedAt": "2026-12-04T18:31:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/Rh9h5ZKeQP4/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=Rh9h5ZKeQP4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Rh9h5ZKeQP4",
-      "source": "YouTube"
-    },
-    {
-      "id": "YWVUlx3EJdA",
-      "title": "Sacramento Kings GM Scott Perry on Malik Monk game refusal report",
-      "description": "Sacramento Kings GM Scott Perry is asked about a report that Malik Monk refused to enter a game and was fined as a result.",
-      "channelTitle": "KCRA 3",
-      "publishedAt": "2026-12-04T18:05:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/YWVUlx3EJdA/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=YWVUlx3EJdA",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/YWVUlx3EJdA",
-      "source": "YouTube"
-    },
-    {
-      "id": "ypsDI5hkIgo",
-      "title": "KINGS REBUILDING! LAKERS TRADE COMING?!",
-      "description": "Lakers Trade with the Sacramento Kings might have just gotten more likely. Lakers News of landing some Kings players could be ...",
-      "channelTitle": "As It Stands Lakers",
-      "publishedAt": "2026-12-04T18:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/ypsDI5hkIgo/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=ypsDI5hkIgo",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ypsDI5hkIgo",
-      "source": "YouTube"
-    },
-    {
-      "id": "50il4u4gYOg",
-      "title": "Top 5 Barehanded Catches P2 in MLB History #mlb #baseball #ranking",
-      "description": "Barehanded catches where fielders ditched the glove and trusted their hands. Gutsy grabs on hot grounders and slow rollers that ...",
-      "channelTitle": "PlayRiot Kings",
-      "publishedAt": "2026-12-04T18:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/50il4u4gYOg/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=50il4u4gYOg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/50il4u4gYOg",
-      "source": "YouTube"
-    },
-    {
       "id": "8ep_LeRHcVY",
       "title": "Barbershop Talk 🎙️💈 Episode 23| 🏀 Lets Talk About The NBA | Join The Conversation",
       "description": "this Livestream YouTube video, i talk about the nba and share my reaction to the kings firing their coach. i want to hear from you.",
@@ -625,92 +745,8 @@
       "source": "YouTube"
     },
     {
-      "id": "O8gz1fGWrG0",
-      "title": "2-19. FIRED. Kings Fire Doug Christie, Woodson Takes Over 😱 #Shorts",
-      "description": "They post it first. We prove it first. CONFIRMED, per Reuters (first reported by ESPN's Shams Charania): the Sacramento Kings ...",
-      "channelTitle": "Beyond Normal Sports",
-      "publishedAt": "2026-12-04T17:32:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/O8gz1fGWrG0/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=O8gz1fGWrG0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/O8gz1fGWrG0",
-      "source": "YouTube"
-    },
-    {
-      "id": "7rTV3NkTMjU",
-      "title": "🚨BREAKING NEWS🚨 This Can Be HUGE For The Sacramento Kings... + And The Latest NBA News",
-      "description": "Blaccout Sports. Built in NY, heard everywhere. Knicks, Jets and Yankees talk from someone who grew up living and breathing ...",
-      "channelTitle": "Blaccout Sports",
-      "publishedAt": "2026-12-04T17:12:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/7rTV3NkTMjU/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=7rTV3NkTMjU",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/7rTV3NkTMjU",
-      "source": "YouTube"
-    },
-    {
-      "id": "oYt2CL3Nr-k",
-      "title": "Kings Fire Coach Doug Christie After 2-19 Start",
-      "description": "The Sacramento Kings fired head coach Doug Christie on Thursday after a 2-19 start to the 2026-27 NBA season. Follow Daily ...",
-      "channelTitle": "Daily Flash News",
-      "publishedAt": "2026-12-04T17:07:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/oYt2CL3Nr-k/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=oYt2CL3Nr-k",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/oYt2CL3Nr-k",
-      "source": "YouTube"
-    },
-    {
-      "id": "ogrqBW_pB-w",
-      "title": "This CANNOT Be Ignored... | Daily Sacramento Kings News &amp; Rumors",
-      "description": "Kings Latest is not endorsed, sponsored by, or affiliated with the NBA or its 30 teams. The content of our videos is intended for ...",
-      "channelTitle": "Kings Latest",
-      "publishedAt": "2026-12-04T16:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/ogrqBW_pB-w/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=ogrqBW_pB-w",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ogrqBW_pB-w",
-      "source": "YouTube"
-    },
-    {
-      "id": "xzPUW-5yKp8",
-      "title": "Why the Kings Fired Doug Christie | Scottie Barnes: Superstar | Voicemails",
-      "description": "The Sacramento Kings fired Doug Christie after a 2-19 start, the worst in the NBA, and named Mike Woodson interim coach.",
-      "channelTitle": "Game Theory Podcast w/ Sam Vecenie",
-      "publishedAt": "2026-12-04T16:19:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/xzPUW-5yKp8/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=xzPUW-5yKp8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/xzPUW-5yKp8",
-      "source": "YouTube"
-    },
-    {
-      "id": "O38C7MAK_Uo",
-      "title": "Sacramento Kings Malik Monk TRASHES teammates publicly while on FaceTime with RUSSELL WESTBROOK?",
-      "description": "Sacramento Kings guard Malik Monk allegedly TRASHED players & coaches in the locker room after a game while on FaceTime ...",
-      "channelTitle": "Berson Sports - The AlexyKnowsBall Podcast & More",
-      "publishedAt": "2026-12-04T16:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/O38C7MAK_Uo/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=O38C7MAK_Uo",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/O38C7MAK_Uo",
-      "source": "YouTube"
-    },
-    {
-      "id": "COe3LRV-8oQ",
-      "title": "🚨 Sacramento Kings Sack Coach Christie After Historic 2-19 Start 😱 #Shorts",
-      "description": "The Sacramento Kings have officially fired head coach Doug Christie following a catastrophic 2-19 start—the worst in franchise ...",
-      "channelTitle": "Goopedia",
-      "publishedAt": "2026-12-04T15:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/COe3LRV-8oQ/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=COe3LRV-8oQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/COe3LRV-8oQ",
-      "source": "YouTube"
-    },
-    {
       "id": "IMLIpdxxNDM",
-      "title": "WHEN STEPH CURRY CAME BACK FROM 0-2 AGAINST THE KINGS 🔥",
+      "title": "WHEN STEPH CURRY CAME BACK FROM 0-2 AGAINST THE SACRAMENTO KINGS",
       "description": "Golden Hoops Merch: https://golden-hoops-store.myshopify.com/ NBA video clips used in this video are licensed through ...",
       "channelTitle": "Golden Hoops",
       "publishedAt": "2026-12-04T14:27:53Z",
@@ -853,18 +889,6 @@
       "source": "YouTube"
     },
     {
-      "id": "BrMo3kzia_k",
-      "title": "Kings fire head coach Doug Christie after 2-19 start",
-      "description": "Kings fire head coach Doug Christie after 2-19 start.",
-      "channelTitle": "FOX40 News",
-      "publishedAt": "2026-12-04T02:15:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/BrMo3kzia_k/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=BrMo3kzia_k",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/BrMo3kzia_k",
-      "source": "YouTube"
-    },
-    {
       "id": "R8mjWAVYCWY",
       "title": "Kings fans react after Sacramento fires head coach Doug Christie",
       "description": "Sacramento Kings fans say a coaching change may not be enough, calling for a clearer plan to develop talent and build a winning ...",
@@ -910,6 +934,18 @@
       "category": "Interviews",
       "url": "https://www.youtube.com/watch?v=ge_jJwfxsko",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ge_jJwfxsko",
+      "source": "YouTube"
+    },
+    {
+      "id": "bdXfiwE6npc",
+      "title": "The Dismissal of Doug Christie: &quot;Difficult Day For Me,&quot; Sacramento Kings GM Scott Perry",
+      "description": "DIGITALIZED EDITORIALS .PUBLIC RECORD – 30 – ✍️ Tony ‌Ray‌ ‌Harvey‌ ‌|‌ Public Information Officer ...",
+      "channelTitle": "Tony Ray Harvey 🎙",
+      "publishedAt": "2026-12-03T23:24:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/bdXfiwE6npc/hqdefault.jpg",
+      "category": "Interviews",
+      "url": "https://www.youtube.com/watch?v=bdXfiwE6npc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/bdXfiwE6npc",
       "source": "YouTube"
     },
     {
@@ -1009,6 +1045,18 @@
       "source": "YouTube"
     },
     {
+      "id": "uskVUaO69rw",
+      "title": "The Daily Card: Thursday, Dec 3 Best Bets Across the Board",
+      "description": "Best Bets & Analysis for the sports day ahead with your hosts @princeofpicks10, @DrewDulucchi1 & @SternBets! Covering the ...",
+      "channelTitle": "OnlyBets Sports Podcast by SternBets & Prince!",
+      "publishedAt": "2026-12-03T19:24:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/uskVUaO69rw/hqdefault.jpg",
+      "category": "Analysis & Podcasts",
+      "url": "https://www.youtube.com/watch?v=uskVUaO69rw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/uskVUaO69rw",
+      "source": "YouTube"
+    },
+    {
       "id": "PMpHo8tN9DI",
       "title": "&quot;DOUG TOOK THE BULLETS!&quot; 4 Kings Shows React to Sacramento FIRING Doug Christie (2-19)",
       "description": "BREAKING IN SACRAMENTO! Following Wednesday's 116-101 loss in Phoenix and a franchise-worst 2-19 start to the season, ...",
@@ -1093,6 +1141,18 @@
       "source": "YouTube"
     },
     {
+      "id": "3FDugoKKvLg",
+      "title": "Kings Fans Want Doug Christie Gone After Suns Rout | Kings vs Suns 101-116 | NBA Reactions",
+      "description": "Kings Fans Want Doug Christie Gone After Suns Rout | Kings vs Suns 101-116 | NBA Reactions TIMESTAMPS 0:00 - Cold open ...",
+      "channelTitle": "Fan Zone Reacts",
+      "publishedAt": "2026-12-03T16:10:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/3FDugoKKvLg/hqdefault.jpg",
+      "category": "Fan Reactions",
+      "url": "https://www.youtube.com/watch?v=3FDugoKKvLg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/3FDugoKKvLg",
+      "source": "YouTube"
+    },
+    {
       "id": "O7dZJZJKrXQ",
       "title": "PHOENIX SUNS BEAT SACRAMENTO KINGS 116-101 | Full Game Highlights 🏀🔥😤",
       "description": "BOOK COOKS AT HOME! Phoenix beats Sacramento 116-101 in a full-game highlight recap — Devin Booker scored 31 to ...",
@@ -1129,30 +1189,6 @@
       "source": "YouTube"
     },
     {
-      "id": "QH4q8ZZKCgQ",
-      "title": "PHOENIX SUNS VS SACRAMENTO KINGS FULL GAME NBA HIGHLIGHTS DECEMBER 2 2026 #shorts MATCH 9",
-      "description": "Full Game Highlights PHOENIX SUNS VS SACRAMENTO KINGS Full Game Highlights Game PHOENIX SUNS vs ...",
-      "channelTitle": "MetavoicesMusic",
-      "publishedAt": "2026-12-03T12:25:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/QH4q8ZZKCgQ/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=QH4q8ZZKCgQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/QH4q8ZZKCgQ",
-      "source": "YouTube"
-    },
-    {
-      "id": "tpfyqnZCesA",
-      "title": "PHOENIX SUNS VS SACRAMENTO KINGS FULL GAME NBA HIGHLIGHTS DECEMBER 2 2026 #shorts MATCH 3",
-      "description": "Full Game Highlights PHOENIX SUNS VS SACRAMENTO KINGS Full Game Highlights Game PHOENIX SUNS vs ...",
-      "channelTitle": "MetavoicesMusic",
-      "publishedAt": "2026-12-03T12:24:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/tpfyqnZCesA/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=tpfyqnZCesA",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/tpfyqnZCesA",
-      "source": "YouTube"
-    },
-    {
       "id": "oy6wb0hDlJk",
       "title": "Normal time wasn&#39;t enough | Phoenix Suns vs Sacramento Kings | NBA Highlights",
       "description": "NBA 2026-27 | 2026-12-02 | Mortgage Matchup Center Phoenix Suns vs Sacramento Kings. Spoilers below. Every made basket ...",
@@ -1174,42 +1210,6 @@
       "category": "Interviews",
       "url": "https://www.youtube.com/watch?v=m3tmwgsj62Q",
       "embedUrl": "https://www.youtube-nocookie.com/embed/m3tmwgsj62Q",
-      "source": "YouTube"
-    },
-    {
-      "id": "fnCCsFa-rAs",
-      "title": "Phoenix Suns vs Sacramento Kings Live Reaction Play by Play Chatting Opening Pokemon Packs",
-      "description": "nba2k @phoenixsuns #pokemon #cards #packs #nba #nba2k27 #suns #ImpairedVision #az #phoenix #disabledgamer ...",
-      "channelTitle": "JozaFromPHX",
-      "publishedAt": "2026-12-03T05:26:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/fnCCsFa-rAs/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=fnCCsFa-rAs",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/fnCCsFa-rAs",
-      "source": "YouTube"
-    },
-    {
-      "id": "IFddNDdjfpI",
-      "title": "What Doug Christie saw from Maxime Raynaud in Kings return | NBC Sports California",
-      "description": "Kings coach Doug Christie speaks to reporters after Sacramento's 116-101 loss to the Phoenix Suns on Wednesday at Mortgage ...",
-      "channelTitle": "NBC Sports Bay Area & California",
-      "publishedAt": "2026-12-03T05:25:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/IFddNDdjfpI/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=IFddNDdjfpI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/IFddNDdjfpI",
-      "source": "YouTube"
-    },
-    {
-      "id": "swG6UyyAxt4",
-      "title": "Instant Reaction To The Phoenix Suns BEATING The Sacramento Kings 🔥#nba #phoenixsuns #devinbooker",
-      "description": "",
-      "channelTitle": "Locked On Suns",
-      "publishedAt": "2026-12-03T04:39:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/swG6UyyAxt4/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=swG6UyyAxt4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/swG6UyyAxt4",
       "source": "YouTube"
     }
   ]
