@@ -1,6 +1,6 @@
 {
   "title": "Sacramento Kings YouTube Videos",
-  "updatedAt": "2026-12-18T05:09:06.115727+00:00",
+  "updatedAt": "2026-12-18T12:32:35.151077+00:00",
   "source": "YouTube Data API v3",
   "searches": [
     "Sacramento Kings",
@@ -12,6 +12,78 @@
   ],
   "count": 100,
   "videos": [
+    {
+      "id": "JlaXYyzUHcc",
+      "title": "뉴올리언스 vs 새크라멘토 | 8승 중 3승이 같은 팀 상대 | 12/19 NBA 정규시즌 분석",
+      "description": "뉴올리언스와 새크라멘토의 12월 19일 경기 프리뷰입니다. · 상대 전적: 3전 3승 — 뉴올리언스 8승 중 3승 · 최근 경기력: 최근 7패 ...",
+      "channelTitle": "스포츠분석·토토분석 | 판다스포츠",
+      "publishedAt": "2026-12-18T09:55:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/JlaXYyzUHcc/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=JlaXYyzUHcc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JlaXYyzUHcc",
+      "source": "YouTube"
+    },
+    {
+      "id": "ogRdkbwiZgM",
+      "title": "Kings at Thunder · 2026-12-16",
+      "description": "The Thunder took a 20-point lead into the fourth quarter. Thunder 113, Kings 102. Shai Gilgeous-Alexander scored 27 points for ...",
+      "channelTitle": "NightlyHoops",
+      "publishedAt": "2026-12-18T08:58:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/ogRdkbwiZgM/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=ogRdkbwiZgM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ogRdkbwiZgM",
+      "source": "YouTube"
+    },
+    {
+      "id": "5NULBl0Mz5Q",
+      "title": "TAKE THE BUMP LETS BUMP 🏃🏾‍♂️ SACRAMENTO KINGS ALVIN AND DA CHIMP MONKS ❤️ 🏀",
+      "description": "",
+      "channelTitle": "BJ Young Youtube",
+      "publishedAt": "2026-12-18T06:57:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/5NULBl0Mz5Q/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=5NULBl0Mz5Q",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/5NULBl0Mz5Q",
+      "source": "YouTube"
+    },
+    {
+      "id": "hACElw3DRo8",
+      "title": "#Shorts New Orleans Pelicans vs Sacramento Kings Prediction - Dec 18, 2026",
+      "description": "New Orleans Pelicans vs Sacramento Kings on Dec 18, 2026 — AI-powered score prediction and betting pick. Model prediction: ...",
+      "channelTitle": "Odds Insights",
+      "publishedAt": "2026-12-18T06:57:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/hACElw3DRo8/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=hACElw3DRo8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/hACElw3DRo8",
+      "source": "YouTube"
+    },
+    {
+      "id": "B4I-K5xOvbk",
+      "title": "NBA Matchup Odds Insights - New Orleans Pelicans vs Sacramento Kings - Dec 18, 2026",
+      "description": "New Orleans Pelicans vs Sacramento Kings (Dec 18, 2026): AI-powered betting picks, team stats, injury reports, and key matchup ...",
+      "channelTitle": "Odds Insights",
+      "publishedAt": "2026-12-18T06:29:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/B4I-K5xOvbk/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=B4I-K5xOvbk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/B4I-K5xOvbk",
+      "source": "YouTube"
+    },
+    {
+      "id": "0T7xLgwXhlA",
+      "title": "JUAN GOMEZ DE LIAÑO PINANSIN ni NBA Coach Bobby Jackson?! SACRAMENTO KINGS UPDATE! KAI SOTTO!",
+      "description": "Isang malaking development para sa Philippine basketball! Juan Gomez de Liaño caught the attention of Sacramento Kings ...",
+      "channelTitle": "Hoops Pilipinas",
+      "publishedAt": "2026-12-18T05:48:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/0T7xLgwXhlA/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=0T7xLgwXhlA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0T7xLgwXhlA",
+      "source": "YouTube"
+    },
     {
       "id": "W7W1QMN2Ibs",
       "title": "SACRAMENTO MIGHT BE WASTING ITS NEXT SUPERSTAR",
@@ -295,7 +367,7 @@
       "channelTitle": "NBA Video Clips",
       "publishedAt": "2026-12-17T19:55:45Z",
       "thumbnail": "https://i.ytimg.com/vi/x4ZX2kQN75A/hqdefault.jpg",
-      "category": "Kings",
+      "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=x4ZX2kQN75A",
       "embedUrl": "https://www.youtube-nocookie.com/embed/x4ZX2kQN75A",
       "source": "YouTube"
@@ -307,7 +379,7 @@
       "channelTitle": "NBA Video Clips",
       "publishedAt": "2026-12-17T19:52:53Z",
       "thumbnail": "https://i.ytimg.com/vi/jJ38k5BV0-g/hqdefault.jpg",
-      "category": "Kings",
+      "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=jJ38k5BV0-g",
       "embedUrl": "https://www.youtube-nocookie.com/embed/jJ38k5BV0-g",
       "source": "YouTube"
@@ -319,21 +391,9 @@
       "channelTitle": "Shiftfourz",
       "publishedAt": "2026-12-17T19:51:19Z",
       "thumbnail": "https://i.ytimg.com/vi/2tPf45RTK9s/hqdefault.jpg",
-      "category": "Kings",
+      "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=2tPf45RTK9s",
       "embedUrl": "https://www.youtube-nocookie.com/embed/2tPf45RTK9s",
-      "source": "YouTube"
-    },
-    {
-      "id": "PH_twQKvVg0",
-      "title": "Kings @ Thunder Watch Party! (12-16-26)",
-      "description": "Join Marcos & the Jet as they watch the end of the Kings vs Thunder!",
-      "channelTitle": "Behind The Back Podcast",
-      "publishedAt": "2026-12-17T19:46:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/PH_twQKvVg0/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=PH_twQKvVg0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/PH_twQKvVg0",
       "source": "YouTube"
     },
     {
@@ -442,6 +502,18 @@
       "category": "News",
       "url": "https://www.youtube.com/watch?v=MJ6Vcy6HfDA",
       "embedUrl": "https://www.youtube-nocookie.com/embed/MJ6Vcy6HfDA",
+      "source": "YouTube"
+    },
+    {
+      "id": "XQeGdVAm3Rc",
+      "title": "Nikola Topic 6 pts 3 rebs 2 asts vs Kings 26/27 season",
+      "description": "Go to https://BallHoggloves.com Ball Hog Gloves You are watching my videos with music because of copyrights. Sorry for ...",
+      "channelTitle": "ZH Highlights",
+      "publishedAt": "2026-12-17T13:55:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/XQeGdVAm3Rc/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=XQeGdVAm3Rc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/XQeGdVAm3Rc",
       "source": "YouTube"
     },
     {
@@ -625,6 +697,18 @@
       "source": "YouTube"
     },
     {
+      "id": "ANEZ5ADVFSg",
+      "title": "Zach LaVine - 14 Points, 3 Rebounds, 2 Assists vs Thunder - 2026-27 Regular Season",
+      "description": "The 2026-27 Regular Season matchup with Thunder saw Zach LaVine help out his team in various ways. Recording 14 points on ...",
+      "channelTitle": "CourtVision",
+      "publishedAt": "2026-12-17T08:03:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/ANEZ5ADVFSg/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=ANEZ5ADVFSg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ANEZ5ADVFSg",
+      "source": "YouTube"
+    },
+    {
       "id": "NGrmBx9UPxc",
       "title": "Aday Mara CHANGES THE GAME For OKC Thunder | Taking Care of Kings | Nique Clifford Revenge Game",
       "description": "Aday Mara changes the Oklahoma City Thunder's ceiling with a dominant two-way performance against the Sacramento Kings.",
@@ -754,30 +838,6 @@
       "category": "Interviews",
       "url": "https://www.youtube.com/watch?v=L_qDB1I0gqA",
       "embedUrl": "https://www.youtube-nocookie.com/embed/L_qDB1I0gqA",
-      "source": "YouTube"
-    },
-    {
-      "id": "bCR5FLRb-jI",
-      "title": "Watch top plays, highlights from Kings’ 113-102 loss to Thunder | NBC Sports California",
-      "description": "Watch extended highlights of the Sacramento Kings' 113-102 loss to the Oklahoma City Thunder on Wednesday night at Paycom ...",
-      "channelTitle": "NBC Sports Bay Area & California",
-      "publishedAt": "2026-12-17T04:05:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/bCR5FLRb-jI/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=bCR5FLRb-jI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/bCR5FLRb-jI",
-      "source": "YouTube"
-    },
-    {
-      "id": "28dD2byA4sk",
-      "title": "KINGS at THUNDER | FULL GAME HIGHLIGHTS | December 16, 2026",
-      "description": "The Thunder defeated the Kings, 113-102 tonight in Oklahoma City. Shai Gilgeous-Alexander contributed a team-high 27 points ...",
-      "channelTitle": "NBA",
-      "publishedAt": "2026-12-17T03:59:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/28dD2byA4sk/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=28dD2byA4sk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/28dD2byA4sk",
       "source": "YouTube"
     },
     {
@@ -1150,66 +1210,6 @@
       "category": "Analysis & Podcasts",
       "url": "https://www.youtube.com/watch?v=Kt4XBeFgma8",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Kt4XBeFgma8",
-      "source": "YouTube"
-    },
-    {
-      "id": "ufuvAHHQ3Gk",
-      "title": "Mike Woodson earns first win as Kings interim head coach, talks defense and accountability",
-      "description": "Mike Woodson earned his first win as Sacramento Kings interim head coach as the team rallied from a double-digit fourth-quarter ...",
-      "channelTitle": "FOX40 News",
-      "publishedAt": "2026-12-11T09:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/ufuvAHHQ3Gk/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=ufuvAHHQ3Gk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ufuvAHHQ3Gk",
-      "source": "YouTube"
-    },
-    {
-      "id": "6bTM67D-FVg",
-      "title": "Brian Goorjian and Mawot Mag press conference vs New Zealand Breakers - Round 12, NBL27",
-      "description": "Sydney's Brian Goorjian and Mawot Mag spoke to the media following the Kings' win over New Zealand, in the Optus Download.",
-      "channelTitle": "National Basketball League",
-      "publishedAt": "2026-12-11T08:56:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/6bTM67D-FVg/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=6bTM67D-FVg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/6bTM67D-FVg",
-      "source": "YouTube"
-    },
-    {
-      "id": "CL6XGyxunpA",
-      "title": "Darius Acuff Jr. on his clutch fourth quarter, confidence and Kings&#39; comeback win",
-      "description": "Darius Acuff Jr. scored 18 points in the fourth quarter to lead the Sacramento Kings to a comeback win over the Minnesota ...",
-      "channelTitle": "FOX40 News",
-      "publishedAt": "2026-12-11T08:53:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/CL6XGyxunpA/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=CL6XGyxunpA",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/CL6XGyxunpA",
-      "source": "YouTube"
-    },
-    {
-      "id": "JDGHUlg3bk0",
-      "title": "Darius Acuff Jr. is not afraid to keep shooting 😂 | NBC Sports California",
-      "description": "DariusAcuff #DariusAcuffJr #Sacramento #Kings #SacramentoKings #Minnesota #Timberwolves #MinnesotaTimberwolves #NBA ...",
-      "channelTitle": "NBC Sports Bay Area & California",
-      "publishedAt": "2026-12-11T08:03:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/JDGHUlg3bk0/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=JDGHUlg3bk0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/JDGHUlg3bk0",
-      "source": "YouTube"
-    },
-    {
-      "id": "b7vOk0tLf0s",
-      "title": "Darius Acuff Jr. on pouring in 18 of his 29 points in the 4th in Kings 109-106 win over Timberwolves",
-      "description": "Darius Acuff Jr. talks about his fourth quarter eruption, scoring 18 of his 29 points to rally his Kings from a 14-point hole to earn ...",
-      "channelTitle": "KCRA 3",
-      "publishedAt": "2026-12-11T07:50:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/b7vOk0tLf0s/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=b7vOk0tLf0s",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/b7vOk0tLf0s",
       "source": "YouTube"
     }
   ]
