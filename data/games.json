@@ -4,7 +4,7 @@
   "seasonType": "2",
   "seasonLabel": "2026–27 REGULAR SEASON",
   "source": "ESPN public scoreboard/schedule API",
-  "updatedAt": "2026-12-20T19:32:07.954137+00:00",
+  "updatedAt": "2026-12-20T22:43:51.713223+00:00",
   "games": [
     {
       "id": "401909842",
@@ -540,8 +540,8 @@
     },
     {
       "id": "401910326",
-      "date": "2027-01-13T04:00Z",
-      "time": "2027-01-13T04:00Z",
+      "date": "2027-01-13T03:00Z",
+      "time": "2027-01-13T03:00Z",
       "opponent": "Golden State Warriors",
       "opponentAbbr": "GS",
       "isHome": false,
