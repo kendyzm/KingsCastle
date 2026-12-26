@@ -1,6 +1,6 @@
 {
   "title": "Sacramento Kings YouTube Videos",
-  "updatedAt": "2026-12-26T05:43:11.038523+00:00",
+  "updatedAt": "2026-12-26T12:52:31.910122+00:00",
   "source": "YouTube Data API v3",
   "searches": [
     "Sacramento Kings",
@@ -12,6 +12,78 @@
   ],
   "count": 100,
   "videos": [
+    {
+      "id": "gCatNdNmJyc",
+      "title": "NBA 2K27 Career Mode Episode 5: Sacramento Kings vs New Orleans Pelicans",
+      "description": "NBA 2K27 on Sacramento Kings vs New Orleans Pelicans This game was captured and played on PS5. Match: Sacramento ...",
+      "channelTitle": "DeltaGamer64",
+      "publishedAt": "2026-12-26T11:18:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/gCatNdNmJyc/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=gCatNdNmJyc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/gCatNdNmJyc",
+      "source": "YouTube"
+    },
+    {
+      "id": "TcNtRZOaUTg",
+      "title": "最弱キングスに全盛期ジョーダンを入れても、プレーインに届かなかった？",
+      "description": "今季最弱のチームに、全盛期のレジェンドを入れたら優勝できるのでしょうか。12月24日時点でリーグ最下位、4勝25敗の ...",
+      "channelTitle": "NBALab",
+      "publishedAt": "2026-12-26T11:09:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/TcNtRZOaUTg/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=TcNtRZOaUTg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/TcNtRZOaUTg",
+      "source": "YouTube"
+    },
+    {
+      "id": "zfjxBfSQOzo",
+      "title": "NBA 2K26 3-Level Scoring PG Sacramento Kings LIVE",
+      "description": "",
+      "channelTitle": "Retro46Gaming ",
+      "publishedAt": "2026-12-26T09:15:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/zfjxBfSQOzo/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=zfjxBfSQOzo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zfjxBfSQOzo",
+      "source": "YouTube"
+    },
+    {
+      "id": "VY76FFNXaXQ",
+      "title": "NBA 2K27 Career Mode Episode 4: Sacramento Kings vs San Antonio Spurs",
+      "description": "NBA 2K27 on Sacramento Kings Career Mode Sacramento Kings vs San Antonio Spurs This game was captured and played on ...",
+      "channelTitle": "DeltaGamer64",
+      "publishedAt": "2026-12-26T08:02:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/VY76FFNXaXQ/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=VY76FFNXaXQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VY76FFNXaXQ",
+      "source": "YouTube"
+    },
+    {
+      "id": "l7-RZ27rH0I",
+      "title": "Kings Costing Acuff Rookie of the Year",
+      "description": "Darius Acuff Jr. is averaging 24.6 points and 7.3 assists as a rookie, and his Sacramento Kings have the worst record in the NBA.",
+      "channelTitle": "Jamal Murray",
+      "publishedAt": "2026-12-26T06:25:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/l7-RZ27rH0I/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=l7-RZ27rH0I",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/l7-RZ27rH0I",
+      "source": "YouTube"
+    },
+    {
+      "id": "2vOhx0vd0eQ",
+      "title": "He Scored 37 Points in ONE Quarter… Without Missing 🤯",
+      "description": "13-for-13. 9-for-9 from three. 37 points in 12 minutes. This really happened. On January 23, 2015, Klay Thompson scored 37 ...",
+      "channelTitle": "Sports What If’s",
+      "publishedAt": "2026-12-26T05:17:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/2vOhx0vd0eQ/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=2vOhx0vd0eQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2vOhx0vd0eQ",
+      "source": "YouTube"
+    },
     {
       "id": "DN67LReu3_A",
       "title": "🚨 Cooper Flagg GOES OFF! 39 Points as Mavericks Beat Kings! 🔥 #nba #shorts",
@@ -34,18 +106,6 @@
       "category": "Kings",
       "url": "https://www.youtube.com/watch?v=ezZsxWg5pZ8",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ezZsxWg5pZ8",
-      "source": "YouTube"
-    },
-    {
-      "id": "4FUdcUnBUSQ",
-      "title": "Kings season map: 7 homestands",
-      "description": "Sacramento Kings schedule & where to watch: ...",
-      "channelTitle": "Kings Nightly",
-      "publishedAt": "2026-12-26T02:01:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/4FUdcUnBUSQ/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=4FUdcUnBUSQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/4FUdcUnBUSQ",
       "source": "YouTube"
     },
     {
@@ -139,7 +199,7 @@
       "channelTitle": "Clark Pulse",
       "publishedAt": "2026-12-25T21:00:05Z",
       "thumbnail": "https://i.ytimg.com/vi/q3EbLTQRRM0/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=q3EbLTQRRM0",
       "embedUrl": "https://www.youtube-nocookie.com/embed/q3EbLTQRRM0",
       "source": "YouTube"
@@ -265,6 +325,18 @@
       "source": "YouTube"
     },
     {
+      "id": "C-v3cUCTlR4",
+      "title": "NBA 2K27_ Game versus Sacramento Kings",
+      "description": "",
+      "channelTitle": "moraispinheiro",
+      "publishedAt": "2026-12-25T09:22:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/C-v3cUCTlR4/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=C-v3cUCTlR4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/C-v3cUCTlR4",
+      "source": "YouTube"
+    },
+    {
       "id": "tEmHZnfOy8E",
       "title": "Cooper Flagg: Youngest Ever With 35 and 15, NBA Highlights Today",
       "description": "NBA highlights today: Cooper Flagg, at 20, is the youngest player ever with 35 points and 15 assists in a game. He finished with ...",
@@ -274,6 +346,18 @@
       "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=tEmHZnfOy8E",
       "embedUrl": "https://www.youtube-nocookie.com/embed/tEmHZnfOy8E",
+      "source": "YouTube"
+    },
+    {
+      "id": "cMJeFXdHsAo",
+      "title": "#Shorts Cooper Flagg - Dec 23, 2026 Best Player",
+      "description": "Cooper Flagg was the best player in the NBA on Dec 23, 2026, dropping 39 points as the Dallas Mavericks beat the Sacramento ...",
+      "channelTitle": "Odds Insights",
+      "publishedAt": "2026-12-25T08:27:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/cMJeFXdHsAo/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=cMJeFXdHsAo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/cMJeFXdHsAo",
       "source": "YouTube"
     },
     {
@@ -325,18 +409,6 @@
       "source": "YouTube"
     },
     {
-      "id": "UZSOS4UtyNQ",
-      "title": "Miami Heat @ Sacramento Kings",
-      "description": "All Time Fantasy Basketball League.",
-      "channelTitle": "Ballers Basketball League",
-      "publishedAt": "2026-12-25T04:57:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/UZSOS4UtyNQ/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=UZSOS4UtyNQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/UZSOS4UtyNQ",
-      "source": "YouTube"
-    },
-    {
       "id": "9rnq9i_a59c",
       "title": "39 + 15! Flagg Youngest EVER, Makes NBA History 😱",
       "description": "20 YEARS OLD AND MAKING HISTORY! Cooper Flagg: 39 points, career-high 15 assists, 7 rebounds in Dallas' 117-111 win at ...",
@@ -373,51 +445,15 @@
       "source": "YouTube"
     },
     {
-      "id": "tjW3nnobYa0",
-      "title": "coop did all that to beat the kings by less than double digits 😭",
-      "description": "nba #basketball #fantasybasketball #fyp.",
-      "channelTitle": "Laurenz M.",
-      "publishedAt": "2026-12-25T00:44:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/tjW3nnobYa0/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=tjW3nnobYa0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/tjW3nnobYa0",
-      "source": "YouTube"
-    },
-    {
-      "id": "jiwwfu4qdpY",
-      "title": "Part2 Golden1Center #mamba #stocktonca #golden1center #sacramentokings #sacramento #baskball #hooper",
-      "description": "",
-      "channelTitle": "Rodney Campbell ",
-      "publishedAt": "2026-12-25T00:32:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/jiwwfu4qdpY/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=jiwwfu4qdpY",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/jiwwfu4qdpY",
-      "source": "YouTube"
-    },
-    {
       "id": "RB7ghY6JZj4",
       "title": "Name That Player: The Kings Defensive Legend  #2k27 #jordanera",
       "description": "He was drafted 17th overall by the Seattle SuperSonics in the 1992 NBA Draft, but never played a game for them. After a trade to ...",
       "channelTitle": "Seasoned Sticks",
       "publishedAt": "2026-12-25T00:21:07Z",
       "thumbnail": "https://i.ytimg.com/vi/RB7ghY6JZj4/hqdefault.jpg",
-      "category": "Kings",
+      "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=RB7ghY6JZj4",
       "embedUrl": "https://www.youtube-nocookie.com/embed/RB7ghY6JZj4",
-      "source": "YouTube"
-    },
-    {
-      "id": "yZLXAxtGo60",
-      "title": "What if Dr. Doom got traded to the Kings?",
-      "description": "sacramentokings #drdoom #nba #shorts.",
-      "channelTitle": "What If League",
-      "publishedAt": "2026-12-25T00:20:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/yZLXAxtGo60/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=yZLXAxtGo60",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/yZLXAxtGo60",
       "source": "YouTube"
     },
     {
@@ -499,7 +535,7 @@
       "channelTitle": "As It Stands NBA",
       "publishedAt": "2026-12-24T23:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/U6tGDY7F1-Q/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=U6tGDY7F1-Q",
       "embedUrl": "https://www.youtube-nocookie.com/embed/U6tGDY7F1-Q",
       "source": "YouTube"
@@ -541,6 +577,18 @@
       "source": "YouTube"
     },
     {
+      "id": "Sp0hyJ72RSs",
+      "title": "Cooper Flagg dropped 39 AND 15 ASSISTS... make that make sense 🤯📊",
+      "description": "Cooper Flagg had 39 points, a career-high 15 assists and 7 rebounds for the Dallas Mavericks in their 117-111 win over the ...",
+      "channelTitle": "Run Your Mouth Sports",
+      "publishedAt": "2026-12-24T20:18:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/Sp0hyJ72RSs/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=Sp0hyJ72RSs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Sp0hyJ72RSs",
+      "source": "YouTube"
+    },
+    {
       "id": "gUI4vzAPj-I",
       "title": "All I want for Christmas is beams 😭🎶 @KingCharge #sacramentokings #dallasmavs #nba #basketball",
       "description": "",
@@ -550,6 +598,18 @@
       "category": "Fan Reactions",
       "url": "https://www.youtube.com/watch?v=gUI4vzAPj-I",
       "embedUrl": "https://www.youtube-nocookie.com/embed/gUI4vzAPj-I",
+      "source": "YouTube"
+    },
+    {
+      "id": "FLu60Kj_G4c",
+      "title": "Sacramento Kings Post-Game Press Conference",
+      "description": "Sacramento Kings Post-Game Press Conference live on ABC10.",
+      "channelTitle": "ABC10",
+      "publishedAt": "2026-12-24T18:57:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/FLu60Kj_G4c/hqdefault.jpg",
+      "category": "Interviews",
+      "url": "https://www.youtube.com/watch?v=FLu60Kj_G4c",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/FLu60Kj_G4c",
       "source": "YouTube"
     },
     {
@@ -565,6 +625,18 @@
       "source": "YouTube"
     },
     {
+      "id": "QaxX4oFgkwY",
+      "title": "Is this Raptors/Kings trade inevitable at this point ?",
+      "description": "",
+      "channelTitle": "Just a guy with a basketball",
+      "publishedAt": "2026-12-24T18:35:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/QaxX4oFgkwY/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=QaxX4oFgkwY",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QaxX4oFgkwY",
+      "source": "YouTube"
+    },
+    {
       "id": "c5t6vhA871s",
       "title": "Caleb Martin Breaks Down His Clutch 3 vs. Kings",
       "description": "From the Mavericks' 117-111 win over the Sacramento Kings on Dec. 23, 2026. Full postgame with Dusty May, Cooper Flagg and ...",
@@ -577,6 +649,18 @@
       "source": "YouTube"
     },
     {
+      "id": "srUx2irUixY",
+      "title": "￼ Darius Acuff ties MJ as the fastest player since the merger to reach 700 career points‼️ #sac",
+      "description": "",
+      "channelTitle": "ShotBy_AR",
+      "publishedAt": "2026-12-24T18:23:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/srUx2irUixY/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=srUx2irUixY",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/srUx2irUixY",
+      "source": "YouTube"
+    },
+    {
       "id": "C-klk7_msqE",
       "title": "Kings news, Dec 24: 4 things that changed",
       "description": "Sacramento Kings stats & analysis: ...",
@@ -586,6 +670,18 @@
       "category": "News",
       "url": "https://www.youtube.com/watch?v=C-klk7_msqE",
       "embedUrl": "https://www.youtube-nocookie.com/embed/C-klk7_msqE",
+      "source": "YouTube"
+    },
+    {
+      "id": "34DtohkS2Ms",
+      "title": "WHO GOT CAUGHT SLIPPIN&#39;🤔 Dallas Mavericks vs Sacramento Kings",
+      "description": "WHO GOT CAUGHT SLIPPIN'   Dallas Mavericks vs Sacramento Kings.",
+      "channelTitle": "TheCapperCollective",
+      "publishedAt": "2026-12-24T17:01:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/34DtohkS2Ms/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=34DtohkS2Ms",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/34DtohkS2Ms",
       "source": "YouTube"
     },
     {
@@ -745,6 +841,18 @@
       "source": "YouTube"
     },
     {
+      "id": "CVw3Bepr2S8",
+      "title": "#cooperflagg #bamadebayo #NBA #ballknowledge #funny",
+      "description": "",
+      "channelTitle": "HUY GIA",
+      "publishedAt": "2026-12-24T08:16:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/CVw3Bepr2S8/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=CVw3Bepr2S8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CVw3Bepr2S8",
+      "source": "YouTube"
+    },
+    {
       "id": "Pm0F28NuqAM",
       "title": "Dallas Mavericks vs Sacramento Kings Full Game Highlights - December 23, 2026 | NBA Season",
       "description": "Dallas Mavericks vs Sacramento Kings Full Game Highlights - December 23, 2026 | NBA Season Cooper Flagg exploded for 39 ...",
@@ -754,54 +862,6 @@
       "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=Pm0F28NuqAM",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Pm0F28NuqAM",
-      "source": "YouTube"
-    },
-    {
-      "id": "1P6IMbVK23g",
-      "title": "Dallas Mavericks vs Sacramento Kings Full Game Highlights - December 23, 2026 | NBA Season",
-      "description": "Dallas Mavericks vs Sacramento Kings Full Game Highlights - December 23, 2026 | NBA Season Interested in Kalshi? Eligible ...",
-      "channelTitle": "The CCB Network",
-      "publishedAt": "2026-12-24T07:33:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/1P6IMbVK23g/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=1P6IMbVK23g",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/1P6IMbVK23g",
-      "source": "YouTube"
-    },
-    {
-      "id": "otC_btKNTLo",
-      "title": "DALLAS MAVERICKS VS SACRAMENTO KINGS FULL GAME NBA HIGHLIGHTS DECEMBER 23 2026 #shorts MATCH 10",
-      "description": "Full Game Highlights DALLAS MAVERICKS VS SACRAMENTO KINGS Full Game Highlights Game DALLAS MAVERICKS vs ...",
-      "channelTitle": "MetavoicesMusic",
-      "publishedAt": "2026-12-24T07:33:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/otC_btKNTLo/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=otC_btKNTLo",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/otC_btKNTLo",
-      "source": "YouTube"
-    },
-    {
-      "id": "3wfH2_xbPn8",
-      "title": "DALLAS MAVERICKS VS SACRAMENTO KINGS FULL GAME NBA HIGHLIGHTS DECEMBER 23 2026 #shorts MATCH 9",
-      "description": "Full Game Highlights DALLAS MAVERICKS VS SACRAMENTO KINGS Full Game Highlights Game DALLAS MAVERICKS vs ...",
-      "channelTitle": "MetavoicesMusic",
-      "publishedAt": "2026-12-24T07:33:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/3wfH2_xbPn8/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=3wfH2_xbPn8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/3wfH2_xbPn8",
-      "source": "YouTube"
-    },
-    {
-      "id": "JI-aucB3uv4",
-      "title": "DALLAS MAVERICKS VS SACRAMENTO KINGS FULL GAME NBA HIGHLIGHTS DECEMBER 23 2026 #shorts MATCH 2",
-      "description": "Full Game Highlights DALLAS MAVERICKS VS SACRAMENTO KINGS Full Game Highlights Game DALLAS MAVERICKS vs ...",
-      "channelTitle": "MetavoicesMusic",
-      "publishedAt": "2026-12-24T07:33:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/JI-aucB3uv4/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=JI-aucB3uv4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/JI-aucB3uv4",
       "source": "YouTube"
     },
     {
@@ -907,7 +967,7 @@
       "channelTitle": "Sactown Sports 1140",
       "publishedAt": "2026-12-24T06:25:49Z",
       "thumbnail": "https://i.ytimg.com/vi/Y5NB-X5QzAU/hqdefault.jpg",
-      "category": "Interviews",
+      "category": "Fan Reactions",
       "url": "https://www.youtube.com/watch?v=Y5NB-X5QzAU",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Y5NB-X5QzAU",
       "source": "YouTube"
@@ -919,7 +979,7 @@
       "channelTitle": "Dallas Sports Journal",
       "publishedAt": "2026-12-24T06:25:05Z",
       "thumbnail": "https://i.ytimg.com/vi/Vy-qx5X_UCg/hqdefault.jpg",
-      "category": "Interviews",
+      "category": "Fan Reactions",
       "url": "https://www.youtube.com/watch?v=Vy-qx5X_UCg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Vy-qx5X_UCg",
       "source": "YouTube"
@@ -937,6 +997,18 @@
       "source": "YouTube"
     },
     {
+      "id": "OSZFP5y2P6Y",
+      "title": "Domantas Sabonis: Kings are &quot;trending in the right direction&quot; despite loss to Mavs",
+      "description": "Sacramento Kings center Domantas Sabonis spoke with reporters on Wednesday following their 117-111 loss to the Dallas ...",
+      "channelTitle": "Sactown Sports 1140",
+      "publishedAt": "2026-12-24T06:16:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/OSZFP5y2P6Y/hqdefault.jpg",
+      "category": "Interviews",
+      "url": "https://www.youtube.com/watch?v=OSZFP5y2P6Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OSZFP5y2P6Y",
+      "source": "YouTube"
+    },
+    {
       "id": "oCOYkA2IWso",
       "title": "Dallas Mavericks vs Sacramento Kings Full Game Highlights - December 23, 2026 | NBA Season",
       "description": "GIVEAWAY   https://www.instagram.com/thegametimehighlights/ Follow @thegametimehighlights on Instagram to Enter!",
@@ -946,6 +1018,18 @@
       "category": "Fan Reactions",
       "url": "https://www.youtube.com/watch?v=oCOYkA2IWso",
       "embedUrl": "https://www.youtube-nocookie.com/embed/oCOYkA2IWso",
+      "source": "YouTube"
+    },
+    {
+      "id": "KsfEzWbE3pE",
+      "title": "Cooper Flagg had 39 points and 15 assists, and the Mavs still almost gave this one away...?!",
+      "description": "Cooper Flagg had 39 points and 15 assists, and the Mavs still almost gave this one away to the Sacramento Kings...?! Nick ...",
+      "channelTitle": "Locked On Mavericks",
+      "publishedAt": "2026-12-24T06:03:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/KsfEzWbE3pE/hqdefault.jpg",
+      "category": "Fan Reactions",
+      "url": "https://www.youtube.com/watch?v=KsfEzWbE3pE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/KsfEzWbE3pE",
       "source": "YouTube"
     },
     {
@@ -1126,90 +1210,6 @@
       "category": "Fan Reactions",
       "url": "https://www.youtube.com/watch?v=s0Y8qn3FwAI",
       "embedUrl": "https://www.youtube-nocookie.com/embed/s0Y8qn3FwAI",
-      "source": "YouTube"
-    },
-    {
-      "id": "MuoJX6B92_0",
-      "title": "Wemby’s Reaction to Harrison Barnes’ Dunk 😂 #nba #basketball #highlights #wemby #spurs #funny #goat",
-      "description": "Harrison Barnes throws it down. Wemby explains why he jumped out of his seat. Subscribe to @DouvHoops for more NBA ...",
-      "channelTitle": "douvhoops",
-      "publishedAt": "2026-12-22T01:47:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/MuoJX6B92_0/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=MuoJX6B92_0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/MuoJX6B92_0",
-      "source": "YouTube"
-    },
-    {
-      "id": "XilASYUdgDU",
-      "title": "Giannis Antetokounmpo DUNKS ON 2 PEOPLE!! #nba #basketball",
-      "description": "SUBSCRIBE FOR MORE BASKETBALL REACTIONS.",
-      "channelTitle": "Unfiltered 33 ",
-      "publishedAt": "2026-12-22T01:34:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/XilASYUdgDU/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=XilASYUdgDU",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/XilASYUdgDU",
-      "source": "YouTube"
-    },
-    {
-      "id": "LsTfCgG3hgk",
-      "title": "Mike Woodson shares Kings rookie Darius Acuff Jr.’s top quality | NBC Sports California",
-      "description": "Kings coach Mike Woodson speaks to the media before Sacramento's game against the Orlando Magic on Monday at Kia Center.",
-      "channelTitle": "NBC Sports Bay Area & California",
-      "publishedAt": "2026-12-21T23:29:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/LsTfCgG3hgk/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=LsTfCgG3hgk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/LsTfCgG3hgk",
-      "source": "YouTube"
-    },
-    {
-      "id": "sD0YO6zDCyo",
-      "title": "Twitch: thinkfastbullet #fyp #giannisantetokounmpo #nba #reaction #thinkfastbullet",
-      "description": "",
-      "channelTitle": "thinkfastbullet",
-      "publishedAt": "2026-12-21T22:42:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/sD0YO6zDCyo/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=sD0YO6zDCyo",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/sD0YO6zDCyo",
-      "source": "YouTube"
-    },
-    {
-      "id": "8DcgE6tdmrw",
-      "title": "Shai Gilgeous-Alexander’s Reaction Right Beside Jalen Slawson Says It All! 😂🏀 #NBA",
-      "description": "Shai Gilgeous-Alexander's Reaction Right Beside Jalen Slawson Says It All! #NBA Watch Shai Gilgeous-Alexander (#2 ...",
-      "channelTitle": "NBA_POWER",
-      "publishedAt": "2026-12-21T20:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/8DcgE6tdmrw/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=8DcgE6tdmrw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/8DcgE6tdmrw",
-      "source": "YouTube"
-    },
-    {
-      "id": "jkM0E532Dy8",
-      "title": "Dusty May And Zaccharie Risacher | Full Dallas Mavericks Practice Interviews",
-      "description": "Dallas Mavericks coach Dusty May and wing Zaccharie Risacher spoke after Monday's practice before Dallas visits the Golden ...",
-      "channelTitle": "Dallas Sports Journal",
-      "publishedAt": "2026-12-21T17:42:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/jkM0E532Dy8/hqdefault.jpg",
-      "category": "Interviews",
-      "url": "https://www.youtube.com/watch?v=jkM0E532Dy8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/jkM0E532Dy8",
-      "source": "YouTube"
-    },
-    {
-      "id": "UxNU_cVv-3I",
-      "title": "GIANNIS JUST DISRESPECTED THE ENTIRE KINGS FRANCHISE! 😭💀�",
-      "description": "Giannis Antetokounmpo was on a different level against the Sacramento Kings! The confidence, dominance and sheer ...",
-      "channelTitle": "HoopZone ",
-      "publishedAt": "2026-12-21T17:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/UxNU_cVv-3I/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=UxNU_cVv-3I",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/UxNU_cVv-3I",
       "source": "YouTube"
     }
   ]
