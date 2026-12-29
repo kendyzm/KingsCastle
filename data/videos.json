@@ -1,6 +1,6 @@
 {
   "title": "Sacramento Kings YouTube Videos",
-  "updatedAt": "2026-12-29T14:54:36.306387+00:00",
+  "updatedAt": "2026-12-29T23:29:10.598841+00:00",
   "source": "YouTube Data API v3",
   "searches": [
     "Sacramento Kings",
@@ -13,6 +13,438 @@
   "count": 100,
   "videos": [
     {
+      "id": "9iHGXFo5JWk",
+      "title": "Jaylen Brown OUT Again: Hamstring Worries",
+      "description": "The Philadelphia 76ers have ruled out Jaylen Brown for Tuesday's matchup with the Sacramento Kings due to left hamstring ...",
+      "channelTitle": "Pro Basket Pulse",
+      "publishedAt": "2026-12-29T23:18:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/9iHGXFo5JWk/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=9iHGXFo5JWk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/9iHGXFo5JWk",
+      "source": "YouTube"
+    },
+    {
+      "id": "bOaZIzVoYfs",
+      "title": "🔥NBA Today: Sacramento Kings vs Philadelphia 76ers Full Game | NBA 2K27 4K🏀",
+      "description": "Watch the Philadelphia 76ers take on the Sacramento Kings in a full-game NBA 2K27 CPU vs CPU simulation in 4K. From Golden ...",
+      "channelTitle": "NBA 2K SIMULATION",
+      "publishedAt": "2026-12-29T23:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/bOaZIzVoYfs/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=bOaZIzVoYfs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/bOaZIzVoYfs",
+      "source": "YouTube"
+    },
+    {
+      "id": "-JShXVGuSAk",
+      "title": "76ers vs. Kings Live Streaming Scoreboard, Play-By-Play, Highlights &amp; Stats | NBA League Pass",
+      "description": "Philadelphia 76ers vs. Sacramento Kings live stream for the Sixers vs. Kings game in the 2026 NBA season is right here on Sixers ...",
+      "channelTitle": "76ers Now by Chat Sports",
+      "publishedAt": "2026-12-29T22:58:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/-JShXVGuSAk/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=-JShXVGuSAk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/-JShXVGuSAk",
+      "source": "YouTube"
+    },
+    {
+      "id": "EQdxx3m0N5M",
+      "title": "76ers vs Kings Full Game Highlights | NBA Regular Season 2026 | Dec. 30, 2026 | NBA 2K27 Simulation",
+      "description": "76ers vs Kings Full Game Highlights | NBA Regular Season 2026 | Dec. 30, 2026 | NBA 2K27 Simulation Philadelphia 76ers vs ...",
+      "channelTitle": "DonnieryCabralOfficial 2K Simulations",
+      "publishedAt": "2026-12-29T22:30:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/EQdxx3m0N5M/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=EQdxx3m0N5M",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/EQdxx3m0N5M",
+      "source": "YouTube"
+    },
+    {
+      "id": "D76q3ox1XXM",
+      "title": "Capital City Go-Go vs. College Park Skyhawks - Game Highlights (12/29/2026)",
+      "description": "The NBA G League is the NBA's official minor league. Fans can get a glimpse at the players, coaches and officials competing to ...",
+      "channelTitle": "NBA G League",
+      "publishedAt": "2026-12-29T22:22:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/D76q3ox1XXM/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=D76q3ox1XXM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/D76q3ox1XXM",
+      "source": "YouTube"
+    },
+    {
+      "id": "aLjtzPF0gLk",
+      "title": "Mike Woodson And The Kings Are A Disaster",
+      "description": "Thanks for watching the video, be sure to let me know your thoughts on Mike Woodson and the Kings season so far. If you enjoy ...",
+      "channelTitle": "Run The NBA",
+      "publishedAt": "2026-12-29T22:20:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/aLjtzPF0gLk/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=aLjtzPF0gLk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/aLjtzPF0gLk",
+      "source": "YouTube"
+    },
+    {
+      "id": "BBoznqFjBWE",
+      "title": "Darius Acuff Jr. vs Tyrese Maxey: the star duel before Kings vs 76ers",
+      "description": "Sacramento Kings vs 76ers stats & analysis, Darius Acuff Jr.: ...",
+      "channelTitle": "Kings Nightly",
+      "publishedAt": "2026-12-29T22:01:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/BBoznqFjBWE/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=BBoznqFjBWE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/BBoznqFjBWE",
+      "source": "YouTube"
+    },
+    {
+      "id": "o_2FRiuJh3g",
+      "title": "Motor City Cruise vs. Noblesville Boom - Game Highlights (12/29/2026)",
+      "description": "The NBA G League is the NBA's official minor league. Fans can get a glimpse at the players, coaches and officials competing to ...",
+      "channelTitle": "NBA G League",
+      "publishedAt": "2026-12-29T22:01:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/o_2FRiuJh3g/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=o_2FRiuJh3g",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/o_2FRiuJh3g",
+      "source": "YouTube"
+    },
+    {
+      "id": "bMqXkfjJLTM",
+      "title": "Tyrese Maxey: 26.8 a Game, Now vs the #26 D on Guards 🩺 Can&#39;t Guard Him #NBA #Shorts",
+      "description": "Tyrese Maxey is averaging 26.8 points over his last five games (39, 29, 17, 18, 31), with 39 against the Clippers last time out.",
+      "channelTitle": "The DR Model",
+      "publishedAt": "2026-12-29T22:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/bMqXkfjJLTM/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=bMqXkfjJLTM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/bMqXkfjJLTM",
+      "source": "YouTube"
+    },
+    {
+      "id": "QOGy6CCyIqI",
+      "title": "A reconstrução do Kings | Kings",
+      "description": "RUMOR: notícia ainda sem confirmação oficial (fonte: Yahoo Sports). O Sacramento Kings demitiu o técnico Doug Christie após o ...",
+      "channelTitle": "Destaques da NBA",
+      "publishedAt": "2026-12-29T22:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/QOGy6CCyIqI/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=QOGy6CCyIqI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QOGy6CCyIqI",
+      "source": "YouTube"
+    },
+    {
+      "id": "yTdDHYdFYtI",
+      "title": "Philadelphia 76ers vs Sacramento Kings | December 30, 2026 | NBA Regular Season NBA 2K27 Simulation",
+      "description": "Philadelphia 76ers vs Sacramento Kings | December 30, 2026 | NBA Regular Season | NBA 2K27 Simulation Watch the ...",
+      "channelTitle": "Drizzy2k Simulator",
+      "publishedAt": "2026-12-29T22:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/yTdDHYdFYtI/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=yTdDHYdFYtI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/yTdDHYdFYtI",
+      "source": "YouTube"
+    },
+    {
+      "id": "BIGT8rFWLJ4",
+      "title": "Pick of the Day: Sacramento Kings +8.5 vs Philadelphia 76ers",
+      "description": "Pick of the Day for Tuesday, Dec 29: Sacramento Kings +8.5 at home against the Philadelphia 76ers. Philadelphia is 2-8 against ...",
+      "channelTitle": "Picks Corner",
+      "publishedAt": "2026-12-29T21:54:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/BIGT8rFWLJ4/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=BIGT8rFWLJ4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/BIGT8rFWLJ4",
+      "source": "YouTube"
+    },
+    {
+      "id": "jfEllQ63YwU",
+      "title": "De&#39;Aaron Fox TWO-HAND POSTER on Kelly Olynyk 😤 (2022) #Shorts",
+      "description": "On this day | Dec 30, 2022 Breaking it down: Down 2 in the 4th, 6'3\" De'Aaron Fox crossed past Collin Sexton and rose over ...",
+      "channelTitle": "Your Daily Dunk",
+      "publishedAt": "2026-12-29T21:44:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/jfEllQ63YwU/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=jfEllQ63YwU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/jfEllQ63YwU",
+      "source": "YouTube"
+    },
+    {
+      "id": "WwDcH4vQbuM",
+      "title": "Sabonis Trade Talks Are Still Active, But Not Great #nba #nbanews #sacramentokings",
+      "description": "The Nets are signaling the Kings would have to attach something to Domantas Sabonis in any Julius Randle deal. What does the ...",
+      "channelTitle": "Kings Digest",
+      "publishedAt": "2026-12-29T21:37:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/WwDcH4vQbuM/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=WwDcH4vQbuM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/WwDcH4vQbuM",
+      "source": "YouTube"
+    },
+    {
+      "id": "a2vRgjamNPk",
+      "title": "Would You Want Naz In Sacramento?",
+      "description": "The Kings have registered interest in Hornets big man Naz Reid, with Sabonis going to Charlotte if Sacramento had its way.",
+      "channelTitle": "Kings Digest",
+      "publishedAt": "2026-12-29T21:34:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/a2vRgjamNPk/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=a2vRgjamNPk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/a2vRgjamNPk",
+      "source": "YouTube"
+    },
+    {
+      "id": "3KWiiLfTkD8",
+      "title": "Sabonis Does Not Have A High Trade Value... #nba #sacramentokings #domantassabonis #nbanews",
+      "description": "Sam Amick says Domantas Sabonis's trade value is extremely low, and he is owed $94 million over the next two seasons. Should ...",
+      "channelTitle": "Kings Digest",
+      "publishedAt": "2026-12-29T21:30:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/3KWiiLfTkD8/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=3KWiiLfTkD8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/3KWiiLfTkD8",
+      "source": "YouTube"
+    },
+    {
+      "id": "8qROVMYPyhY",
+      "title": "This Was Inevitable...",
+      "description": "Kings trade rumors: Domantas Sabonis's trade value is \"extremely low,\" Sam Amick reports, and the Nets want Sacramento to ...",
+      "channelTitle": "Kings Digest",
+      "publishedAt": "2026-12-29T21:28:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/8qROVMYPyhY/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=8qROVMYPyhY",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/8qROVMYPyhY",
+      "source": "YouTube"
+    },
+    {
+      "id": "JWBxEZCp8tc",
+      "title": "NBA2k27 PHILADELPHIA 76ERS VS SACRAMENTO KINGS",
+      "description": "",
+      "channelTitle": "ALEXANDER",
+      "publishedAt": "2026-12-29T21:11:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/JWBxEZCp8tc/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=JWBxEZCp8tc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JWBxEZCp8tc",
+      "source": "YouTube"
+    },
+    {
+      "id": "QAX19qnX4ak",
+      "title": "Jason Williams: The White Chocolate Story Nobody Talks About | OG LEGENDS #Shorts",
+      "description": "Everyone remembers the elbow pass. Almost nobody remembers the night White Chocolate helped send Shaq and Dwyane ...",
+      "channelTitle": "Joey Case",
+      "publishedAt": "2026-12-29T21:02:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/QAX19qnX4ak/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=QAX19qnX4ak",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QAX19qnX4ak",
+      "source": "YouTube"
+    },
+    {
+      "id": "UfzJlAIPl0Q",
+      "title": "Philadelphia 76ers vs Sacramento Kings | December 29, 2026 | Full Game | Regular Season NBA2K7",
+      "description": "nba #lebronjames #zachlavine Witness an intense NBA2K27 Regular Season matchup as the Philadelphia 76ers face the ...",
+      "channelTitle": "KaTangos TV",
+      "publishedAt": "2026-12-29T20:30:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/UfzJlAIPl0Q/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=UfzJlAIPl0Q",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UfzJlAIPl0Q",
+      "source": "YouTube"
+    },
+    {
+      "id": "iZerMIAOJ7w",
+      "title": "3 NBA Stars for Sale. Why Is Nobody Calling? 📞 #nba",
+      "description": "The Sacramento Kings are 4-26 after Sunday's 122-117 loss to Utah, and ESPN's sources say Zach LaVine, Domantas Sabonis ...",
+      "channelTitle": "SIGNED",
+      "publishedAt": "2026-12-29T20:30:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/iZerMIAOJ7w/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=iZerMIAOJ7w",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/iZerMIAOJ7w",
+      "source": "YouTube"
+    },
+    {
+      "id": "Kf2MFUUZ5RQ",
+      "title": "Acuff 37! Rookie Record 9th 30-Point Game — Kings vs Jazz",
+      "description": "ACUFF 37 — ROOKIE RECORD! @sacramentokings Darius Acuff Jr. 37 pts, 5 ast, 9th 30-point game in 30 career games ...",
+      "channelTitle": "Go Legendary",
+      "publishedAt": "2026-12-29T20:02:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/Kf2MFUUZ5RQ/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=Kf2MFUUZ5RQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Kf2MFUUZ5RQ",
+      "source": "YouTube"
+    },
+    {
+      "id": "_-IFiji-_oM",
+      "title": "Demissão no Kings e trocas | Kings",
+      "description": "RUMOR: notícia ainda sem confirmação oficial (fonte: Yahoo Sports). O Sacramento Kings demitiu o técnico Doug Christie após o ...",
+      "channelTitle": "Destaques da NBA",
+      "publishedAt": "2026-12-29T20:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/_-IFiji-_oM/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=_-IFiji-_oM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/_-IFiji-_oM",
+      "source": "YouTube"
+    },
+    {
+      "id": "cH1gKnaVd2E",
+      "title": "#Shorts Sacramento Kings vs Philadelphia 76ers Prediction - Dec 29, 2026",
+      "description": "Sacramento Kings vs Philadelphia 76ers on Dec 29, 2026 — AI-powered score prediction and betting pick. Model prediction: ...",
+      "channelTitle": "Odds Insights",
+      "publishedAt": "2026-12-29T19:59:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/cH1gKnaVd2E/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=cH1gKnaVd2E",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/cH1gKnaVd2E",
+      "source": "YouTube"
+    },
+    {
+      "id": "LWqi10ppSNc",
+      "title": "NBA Matchup Odds Insights - Sacramento Kings vs Philadelphia 76ers - Dec 29, 2026",
+      "description": "Sacramento Kings vs Philadelphia 76ers (Dec 29, 2026): AI-powered betting picks, team stats, injury reports, and key matchup ...",
+      "channelTitle": "Odds Insights",
+      "publishedAt": "2026-12-29T19:54:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/LWqi10ppSNc/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=LWqi10ppSNc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/LWqi10ppSNc",
+      "source": "YouTube"
+    },
+    {
+      "id": "m2XEW_p6ubc",
+      "title": "NBA Matches Today 🔥 | Heat vs Mavericks, 76ers vs Kings &amp; More | Dec 30, 2026",
+      "description": "NBA MATCHES TODAY – DECEMBER 30, 2026! Get ready for an exciting NBA basketball matchday featuring: Miami Heat vs ...",
+      "channelTitle": "Veer Tricks",
+      "publishedAt": "2026-12-29T19:54:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/m2XEW_p6ubc/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=m2XEW_p6ubc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/m2XEW_p6ubc",
+      "source": "YouTube"
+    },
+    {
+      "id": "7bd12N7UUB0",
+      "title": "NBA Cost Per Win: Spurs $7M vs Kings $49M — Who Runs It Better?",
+      "description": "The Spurs buy wins for $7.08M each — the Kings pay $49.23M for the same thing. Seven times the price, a quarter of the wins.",
+      "channelTitle": "Bball Truth Teller",
+      "publishedAt": "2026-12-29T19:18:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/7bd12N7UUB0/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=7bd12N7UUB0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/7bd12N7UUB0",
+      "source": "YouTube"
+    },
+    {
+      "id": "SEwJL7smBl0",
+      "title": "Trap Game In Sacramento?! #shorts",
+      "description": "Frankie packed no chill for Sacramento. Tonight 10 PM ET the Sixers (21-11, second in the East) face the Kings (4-26, 2-15 at ...",
+      "channelTitle": "Philly Fanatics AI",
+      "publishedAt": "2026-12-29T19:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/SEwJL7smBl0/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=SEwJL7smBl0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SEwJL7smBl0",
+      "source": "YouTube"
+    },
+    {
+      "id": "ANXXMgHaJsg",
+      "title": "Is Domantas Sabonis the most underrated big man in the NBA? 🤔🔥",
+      "description": "Domantas Sabonis just went a perfect 10-for-10 from the field for the Sacramento Kings 25 points, 12 rebounds and 7 assists vs ...",
+      "channelTitle": "Hall Of Highlights",
+      "publishedAt": "2026-12-29T19:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/ANXXMgHaJsg/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=ANXXMgHaJsg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ANXXMgHaJsg",
+      "source": "YouTube"
+    },
+    {
+      "id": "muxgh2PeYUA",
+      "title": "Why Tom Thibodeau Could Make the Kings Relevant Again",
+      "description": "The Athletic's Tony Jones explains why he feels the Sacramento Kings should hire Tom Thibodeau as their next head coach.",
+      "channelTitle": "Sactown Sports 1140",
+      "publishedAt": "2026-12-29T18:14:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/muxgh2PeYUA/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=muxgh2PeYUA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/muxgh2PeYUA",
+      "source": "YouTube"
+    },
+    {
+      "id": "CpY663sLJb0",
+      "title": "Kings promise new bags after &quot;SpongeBo&quot; mistake",
+      "description": "The Sacramento Kings' giveaway bags on SpongeBob Night had a misspelling, causing them to quickly go viral.",
+      "channelTitle": "ABC10",
+      "publishedAt": "2026-12-29T17:56:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/CpY663sLJb0/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=CpY663sLJb0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CpY663sLJb0",
+      "source": "YouTube"
+    },
+    {
+      "id": "1NaoFLVn_sU",
+      "title": "WHO YOU RIDING WITH TONIGHT?! TALK TO ME! 😂🏀#Sixers #SacramentoKings #ryanclark  #shannonsharpe",
+      "description": "",
+      "channelTitle": "FYI",
+      "publishedAt": "2026-12-29T17:53:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/1NaoFLVn_sU/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=1NaoFLVn_sU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/1NaoFLVn_sU",
+      "source": "YouTube"
+    },
+    {
+      "id": "VJO1qiXjZ8s",
+      "title": "Kings vs 76ers, Tuesday 10:00 pm ET: preview &amp; where to watch",
+      "description": "Sacramento Kings vs 76ers preview, injuries & matchup stats: ...",
+      "channelTitle": "Kings Nightly",
+      "publishedAt": "2026-12-29T17:31:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/VJO1qiXjZ8s/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=VJO1qiXjZ8s",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VJO1qiXjZ8s",
+      "source": "YouTube"
+    },
+    {
+      "id": "zBZx3EA-rvs",
+      "title": "76ers vs Kings Pronóstico y Momios (29/12/2026) | NBA — Dinero Fuerte Movió la Línea #Shorts",
+      "description": "Prueba 7 Días Alpha Terminal — Cancela en 1 toque cuando quieras ...",
+      "channelTitle": "WagerBird Español",
+      "publishedAt": "2026-12-29T17:26:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/zBZx3EA-rvs/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=zBZx3EA-rvs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zBZx3EA-rvs",
+      "source": "YouTube"
+    },
+    {
+      "id": "582UPgmfsUo",
+      "title": "Indiana Pacers at Sacramento Kings - December 07, 2003",
+      "description": "",
+      "channelTitle": "andre agostini",
+      "publishedAt": "2026-12-29T17:11:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/582UPgmfsUo/hqdefault.jpg",
+      "category": "Kings",
+      "url": "https://www.youtube.com/watch?v=582UPgmfsUo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/582UPgmfsUo",
+      "source": "YouTube"
+    },
+    {
+      "id": "4hNNfK3mvUM",
+      "title": "76ers vs  Kings Injury Report LeBron James, Joel Embiid Face Uncertain Statuses",
+      "description": "The Philadelphia 76ers (21-11) continue their West Coast trip; this time they take on another California team in the Sacramento ...",
+      "channelTitle": "SportsPulse Global",
+      "publishedAt": "2026-12-29T16:55:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/4hNNfK3mvUM/hqdefault.jpg",
+      "category": "News",
+      "url": "https://www.youtube.com/watch?v=4hNNfK3mvUM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/4hNNfK3mvUM",
+      "source": "YouTube"
+    },
+    {
       "id": "vV9Hj8J_3Vk",
       "title": "Sixers Extend Streak vs Kings",
       "description": "This video breaks down the Philadelphia Sixers' chances of continuing their two-game winning streak against the league-worst ...",
@@ -22,30 +454,6 @@
       "category": "News",
       "url": "https://www.youtube.com/watch?v=vV9Hj8J_3Vk",
       "embedUrl": "https://www.youtube-nocookie.com/embed/vV9Hj8J_3Vk",
-      "source": "YouTube"
-    },
-    {
-      "id": "QOuZHULL34M",
-      "title": "2009 Kobe Bryant scored 38 points vs Sacramento Kings",
-      "description": "",
-      "channelTitle": "KobeTube",
-      "publishedAt": "2026-12-29T14:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/QOuZHULL34M/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=QOuZHULL34M",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/QOuZHULL34M",
-      "source": "YouTube"
-    },
-    {
-      "id": "Q4FgQ9Jn-a8",
-      "title": "Kings schedule this week: 5 games, 76ers first",
-      "description": "Sacramento Kings vs 76ers schedule & where to watch: ...",
-      "channelTitle": "Kings Nightly",
-      "publishedAt": "2026-12-29T13:30:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q4FgQ9Jn-a8/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=Q4FgQ9Jn-a8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Q4FgQ9Jn-a8",
       "source": "YouTube"
     },
     {
@@ -61,18 +469,6 @@
       "source": "YouTube"
     },
     {
-      "id": "Q9XQqX7opUM",
-      "title": "Sacramento Kings vs Philadelphia 76ers Prediction | NBA Pick | Dec. 29, 2026",
-      "description": "Can Sacramento hold home court, or does Philly take this one? I'll share my pick and what tipped it for me. Drop SAC or PHI with ...",
-      "channelTitle": "Drada PickzCrew",
-      "publishedAt": "2026-12-29T13:05:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q9XQqX7opUM/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=Q9XQqX7opUM",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Q9XQqX7opUM",
-      "source": "YouTube"
-    },
-    {
       "id": "U9ItXZBCoDo",
       "title": "DeMar DeRozan Got Waived Twice. Two Teams Still Pay Him.",
       "description": "DeMar DeRozan played six minutes, apologized to the locker room, skipped Christmas, and got waived. Denver still keeps two ...",
@@ -85,37 +481,13 @@
       "source": "YouTube"
     },
     {
-      "id": "oH_1noH0gCU",
-      "title": "Durog bukas ang Philadelphia!#philadelphia #sacramento#NBA #fbreels #everyone",
-      "description": "",
-      "channelTitle": "Paandar Vlog",
-      "publishedAt": "2026-12-29T12:40:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/oH_1noH0gCU/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=oH_1noH0gCU",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/oH_1noH0gCU",
-      "source": "YouTube"
-    },
-    {
-      "id": "Z4m-cBKQe8I",
-      "title": "King Darius #hoodnews #sacramentokings #dariusacuffjr #nba #basketball #sports #foryou #fyp #how",
-      "description": "",
-      "channelTitle": "New Boy Genius",
-      "publishedAt": "2026-12-29T11:22:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/Z4m-cBKQe8I/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=Z4m-cBKQe8I",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Z4m-cBKQe8I",
-      "source": "YouTube"
-    },
-    {
       "id": "TJsy6CL0ivM",
       "title": "LeBron James QUESTIONABLE vs Kings 😳 Will He Play Tuesday? #Shorts",
       "description": "LeBron James is listed QUESTIONABLE for Tuesday's game at the Sacramento Kings (10 PM ET) with low back / sciatica ...",
       "channelTitle": "NBA Pulse",
       "publishedAt": "2026-12-29T09:34:21Z",
       "thumbnail": "https://i.ytimg.com/vi/TJsy6CL0ivM/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=TJsy6CL0ivM",
       "embedUrl": "https://www.youtube-nocookie.com/embed/TJsy6CL0ivM",
       "source": "YouTube"
@@ -139,21 +511,9 @@
       "channelTitle": "NBA Video Clips",
       "publishedAt": "2026-12-29T08:42:22Z",
       "thumbnail": "https://i.ytimg.com/vi/BadlyIZjW7w/hqdefault.jpg",
-      "category": "Kings",
+      "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=BadlyIZjW7w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/BadlyIZjW7w",
-      "source": "YouTube"
-    },
-    {
-      "id": "n8PbTiGF6ls",
-      "title": "CWL TV : Detroit Pistons (18-14) @ Sacramento Kings (18-11)",
-      "description": "",
-      "channelTitle": "CW Ligue",
-      "publishedAt": "2026-12-29T08:27:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/n8PbTiGF6ls/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=n8PbTiGF6ls",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/n8PbTiGF6ls",
       "source": "YouTube"
     },
     {
@@ -175,7 +535,7 @@
       "channelTitle": "KCRA 3",
       "publishedAt": "2026-12-29T07:11:59Z",
       "thumbnail": "https://i.ytimg.com/vi/MuyrS0XwYtk/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=MuyrS0XwYtk",
       "embedUrl": "https://www.youtube-nocookie.com/embed/MuyrS0XwYtk",
       "source": "YouTube"
@@ -193,51 +553,15 @@
       "source": "YouTube"
     },
     {
-      "id": "WQFZA6EZXQQ",
-      "title": "Canucks vs Kings | Live Play by Play, Reaction and Interaction | Next Man Up",
-      "description": "The Vancouver Canucks are back home to face the Los Angeles Kings in another Black Skate game. They will once again have to ...",
-      "channelTitle": "n0thing is perfect",
-      "publishedAt": "2026-12-29T06:41:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/WQFZA6EZXQQ/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=WQFZA6EZXQQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/WQFZA6EZXQQ",
-      "source": "YouTube"
-    },
-    {
       "id": "2wEfD3xtufs",
       "title": "If You&#39;re Not Sure If You Should Still Be Keeping Up With The Kings Do It For Acuff :) #nba #nbanews",
       "description": "Darius Acuff Jr. has scored 30 points or more 9 times and the Kings have lost every one. Draft Kings still has him as the favorite for ...",
       "channelTitle": "Kings Digest",
       "publishedAt": "2026-12-29T06:28:43Z",
       "thumbnail": "https://i.ytimg.com/vi/2wEfD3xtufs/hqdefault.jpg",
-      "category": "Kings",
+      "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=2wEfD3xtufs",
       "embedUrl": "https://www.youtube-nocookie.com/embed/2wEfD3xtufs",
-      "source": "YouTube"
-    },
-    {
-      "id": "fxDLCQzVB00",
-      "title": "Golden 1 Center waits for Philadelphia 76ers | Sacramento Kings vs Philadelphia 76ers | NBA",
-      "description": "NBA 2026-27 | 2026-12-30 | Golden 1 Center Sacramento Kings (4-26) vs Philadelphia 76ers (21-11): real season stats, recent ...",
-      "channelTitle": "Best Most Last",
-      "publishedAt": "2026-12-29T06:26:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/fxDLCQzVB00/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=fxDLCQzVB00",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/fxDLCQzVB00",
-      "source": "YouTube"
-    },
-    {
-      "id": "ZuMICEaEBZc",
-      "title": "Philadelphia 76ers at Sacramento Kings Preview | NBA Odds &amp; Model Look | WEGB Picks #Shorts",
-      "description": "Philadelphia 76ers at Sacramento Kings. Tuesday, Dec 29, 8:00 PM MT on NBA League Pass. WEGB model look: leans PHI ML, ...",
-      "channelTitle": "WEGB Picks",
-      "publishedAt": "2026-12-29T06:25:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZuMICEaEBZc/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=ZuMICEaEBZc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ZuMICEaEBZc",
       "source": "YouTube"
     },
     {
@@ -247,7 +571,7 @@
       "channelTitle": "Kings Digest",
       "publishedAt": "2026-12-29T06:25:05Z",
       "thumbnail": "https://i.ytimg.com/vi/cdhWlj63JdQ/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=cdhWlj63JdQ",
       "embedUrl": "https://www.youtube-nocookie.com/embed/cdhWlj63JdQ",
       "source": "YouTube"
@@ -277,15 +601,15 @@
       "source": "YouTube"
     },
     {
-      "id": "LW2kwW9rnKo",
-      "title": "Name the player Darius Acuff Jr. reminds you of 👇 #kings #nba #shorts",
-      "description": "",
-      "channelTitle": "Delay of Game Hoops",
-      "publishedAt": "2026-12-29T05:38:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/LW2kwW9rnKo/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=LW2kwW9rnKo",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/LW2kwW9rnKo",
+      "id": "OFBbZZpDa0c",
+      "title": "NBA STANDINGS TODAY | NBA GAME HIGHLIGHTS | NBA GAME RESULTS | NBA GAME SCHEDULES DECEMBER 29,2026",
+      "description": "nba #nbaupdates #nbahighlights #nbagamerecap #nbagameplay #nbagamehighlights #nbagameday #nbagame #nbahistory ...",
+      "channelTitle": "RCJC GameTime",
+      "publishedAt": "2026-12-29T05:48:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/OFBbZZpDa0c/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=OFBbZZpDa0c",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OFBbZZpDa0c",
       "source": "YouTube"
     },
     {
@@ -310,18 +634,6 @@
       "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=VFlrPe6ChUc",
       "embedUrl": "https://www.youtube-nocookie.com/embed/VFlrPe6ChUc",
-      "source": "YouTube"
-    },
-    {
-      "id": "CeSKdCS-RZ4",
-      "title": "The kings play king ￼of the hill! #chess #viral #shorts",
-      "description": "",
-      "channelTitle": "The rook brothers",
-      "publishedAt": "2026-12-29T04:53:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/CeSKdCS-RZ4/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=CeSKdCS-RZ4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/CeSKdCS-RZ4",
       "source": "YouTube"
     },
     {
@@ -355,21 +667,9 @@
       "channelTitle": "Locked On Kings (Sacramento)",
       "publishedAt": "2026-12-29T04:07:20Z",
       "thumbnail": "https://i.ytimg.com/vi/C5CSs5u2JCg/hqdefault.jpg",
-      "category": "Kings",
+      "category": "News",
       "url": "https://www.youtube.com/watch?v=C5CSs5u2JCg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/C5CSs5u2JCg",
-      "source": "YouTube"
-    },
-    {
-      "id": "M2pf2nauGWE",
-      "title": "Sacramento Kings Jersey Word Art Print for Sale | Find the Names",
-      "description": "Shop the Sacramento Kings Jersey print: https://dryheatdesigns.com/p/sacramento-kings-jersey-handwritten-drawing.html A ...",
-      "channelTitle": "Dry Heat Designs",
-      "publishedAt": "2026-12-29T03:57:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/M2pf2nauGWE/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=M2pf2nauGWE",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/M2pf2nauGWE",
       "source": "YouTube"
     },
     {
@@ -409,63 +709,15 @@
       "source": "YouTube"
     },
     {
-      "id": "acV0M2yO0xg",
-      "title": "Devon Henderson, The Athletic - 49ers Chiefs Issue, Kings Building Around Darius Acuff Jr",
-      "description": "Subscribe for the latest Sacramentos sports news & videos!! Listen live: https://www.audacy.com/espn1320/listen Visit our website: ...",
-      "channelTitle": "ESPN 1320 - Sacramento's Sports Leader",
-      "publishedAt": "2026-12-29T03:29:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/acV0M2yO0xg/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=acV0M2yO0xg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/acV0M2yO0xg",
-      "source": "YouTube"
-    },
-    {
-      "id": "-Y2WssJ9grk",
-      "title": "The Sacramento Kings Should Pursue Orlando Magic&#39;s Anthony Black",
-      "description": "Subscribe for the latest Sacramentos sports news & videos!! Listen live: https://www.audacy.com/espn1320/listen Visit our website: ...",
-      "channelTitle": "ESPN 1320 - Sacramento's Sports Leader",
-      "publishedAt": "2026-12-29T03:29:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/-Y2WssJ9grk/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=-Y2WssJ9grk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/-Y2WssJ9grk",
-      "source": "YouTube"
-    },
-    {
-      "id": "xcx6cRn8NTc",
-      "title": "Sacramento Kings NEED To Listen To Me! ",
-      "description": "1. RETIRE MIKE BIBBY'S JERSEY — SEND #10 TO THE RAFTERS** This is where it starts. For the Kings not to retire Mike ...",
-      "channelTitle": "Strive Above Others ",
-      "publishedAt": "2026-12-29T02:37:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/xcx6cRn8NTc/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=xcx6cRn8NTc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/xcx6cRn8NTc",
-      "source": "YouTube"
-    },
-    {
-      "id": "QleYJGCQSGY",
-      "title": "Kings: Darius Acuff Jr. 38 pts, 5 reb, 5 ast at Grizzlies",
-      "description": "Sacramento Kings vs Grizzlies player stats & grades, Darius Acuff Jr.: ...",
-      "channelTitle": "Kings Nightly",
-      "publishedAt": "2026-12-29T02:01:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/QleYJGCQSGY/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=QleYJGCQSGY",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/QleYJGCQSGY",
-      "source": "YouTube"
-    },
-    {
-      "id": "cF3fpe-B1-g",
-      "title": "The Kings misspelled SpongeBob on a 7,000-bag giveaway",
-      "description": "The Sacramento Kings gave a SpongeBob cooler bag to the first 7000 fans on December 27, 2026, and the name came out as ...",
-      "channelTitle": "Bucket Logic",
-      "publishedAt": "2026-12-29T01:01:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/cF3fpe-B1-g/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=cF3fpe-B1-g",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/cF3fpe-B1-g",
+      "id": "TDUMCc1xUUM",
+      "title": "Memphis Hustle vs Iowa Wolves - Game Highlights 12/28/2026",
+      "description": "The NBA G League is the NBA's official minor league. Fans can get a glimpse at the players, coaches and officials competing to ...",
+      "channelTitle": "NBA G League",
+      "publishedAt": "2026-12-29T03:13:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/TDUMCc1xUUM/hqdefault.jpg",
+      "category": "Highlights",
+      "url": "https://www.youtube.com/watch?v=TDUMCc1xUUM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/TDUMCc1xUUM",
       "source": "YouTube"
     },
     {
@@ -481,42 +733,6 @@
       "source": "YouTube"
     },
     {
-      "id": "ZEFlfvDqZ10",
-      "title": "Are NBA teams being scared away from making big moves?",
-      "description": "Allen, KC, & Jay break down the mistake, his relationship with Darius Acuff Jr., and whether Woodson has a legitimate shot at ...",
-      "channelTitle": "Sactown Sports 1140",
-      "publishedAt": "2026-12-29T00:51:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZEFlfvDqZ10/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=ZEFlfvDqZ10",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ZEFlfvDqZ10",
-      "source": "YouTube"
-    },
-    {
-      "id": "XeH0KEYRURI",
-      "title": "How Quickly Can the Kings Escape the NBA&#39;s Relegation Zone?",
-      "description": "Allen, KC, & Jay break down the mistake, his relationship with Darius Acuff Jr., and whether Woodson has a legitimate shot at ...",
-      "channelTitle": "Sactown Sports 1140",
-      "publishedAt": "2026-12-29T00:42:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/XeH0KEYRURI/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=XeH0KEYRURI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/XeH0KEYRURI",
-      "source": "YouTube"
-    },
-    {
-      "id": "-CQBSxCL5Hc",
-      "title": "This Was Insane To Witness...",
-      "description": "Sacramento Kings rookie Darius Acuff Jr. scored 37 points against the Utah Jazz, but the Kings lost 122-117 after Utah won the ...",
-      "channelTitle": "Kings Digest",
-      "publishedAt": "2026-12-29T00:18:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/-CQBSxCL5Hc/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=-CQBSxCL5Hc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/-CQBSxCL5Hc",
-      "source": "YouTube"
-    },
-    {
       "id": "Qtmxt0Rbt14",
       "title": "Achiuwa’s Dunk Got Sabonis HYPED! 🔥😤",
       "description": "A filthy no-look pass and a monster slam from Precious Achiuwa! Sabonis' reaction says it all. What was better, the pass or ...",
@@ -529,18 +745,6 @@
       "source": "YouTube"
     },
     {
-      "id": "WEiSWxUmxjo",
-      "title": "Was Lakers vs Kings Game 6 RIGGED? 27 Free Throws in One Quarter #shorts",
-      "description": "The Kings were one win from the 2002 NBA Finals. Then the Lakers shot 27 free throws in the 4th quarter of Game 6. Rigged, or ...",
-      "channelTitle": "Before Greatness",
-      "publishedAt": "2026-12-29T00:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/WEiSWxUmxjo/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=WEiSWxUmxjo",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/WEiSWxUmxjo",
-      "source": "YouTube"
-    },
-    {
       "id": "VqEK4zYD87E",
       "title": "Sacramento Kings vs Philadelphia 76ers FULL GAME HIGHLIGHTS | December 29, 2026|NBA2K23MOD Gameplay",
       "description": "Watch the full game highlights between the Sacramento Kings and Philadelphia 76ers in NBA 2K23 MOD! Who will come out on ...",
@@ -550,30 +754,6 @@
       "category": "Highlights",
       "url": "https://www.youtube.com/watch?v=VqEK4zYD87E",
       "embedUrl": "https://www.youtube-nocookie.com/embed/VqEK4zYD87E",
-      "source": "YouTube"
-    },
-    {
-      "id": "HbKxBH_W2fs",
-      "title": "Domantas Sabonis on his foul trouble struggles, seeing Kings play in close games",
-      "description": "Domantas Sabonis reflects on the Kings coming up short in Sunday night's game against the Jazz, analyzes Sacramento's poor ...",
-      "channelTitle": "KCRA 3",
-      "publishedAt": "2026-12-28T23:28:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/HbKxBH_W2fs/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=HbKxBH_W2fs",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/HbKxBH_W2fs",
-      "source": "YouTube"
-    },
-    {
-      "id": "Lj80xU-hnek",
-      "title": "#dariusacuffjr #kings #sacramentokings #nba check me out on #whatnot at nsncards #rookie #basketball",
-      "description": "",
-      "channelTitle": "NSN Cards",
-      "publishedAt": "2026-12-28T23:27:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/Lj80xU-hnek/hqdefault.jpg",
-      "category": "Kings",
-      "url": "https://www.youtube.com/watch?v=Lj80xU-hnek",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Lj80xU-hnek",
       "source": "YouTube"
     },
     {
@@ -613,51 +793,15 @@
       "source": "YouTube"
     },
     {
-      "id": "xkKnRihHtNo",
-      "title": "DeMar DeRozan Nuggets: Who Still Carries His Salary?",
-      "description": "DeMar DeRozan's Nuggets release (Dec 28, 2026) leaves two teams carrying his money. Who pays now? Data as of December ...",
-      "channelTitle": "The Dollar Exhibit",
-      "publishedAt": "2026-12-28T21:30:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/xkKnRihHtNo/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=xkKnRihHtNo",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/xkKnRihHtNo",
-      "source": "YouTube"
-    },
-    {
       "id": "LEbwVauZ4tA",
       "title": "Russell Westbrook Heard &quot;One of the Better&quot; and Said &quot;Don&#39;t Play Around With It&quot; #shorts",
       "description": "Best or better? One word. On December 21, 2025, after the Sacramento Kings beat the Houston Rockets 125-124 in overtime, ...",
       "channelTitle": "It's2AmDude",
       "publishedAt": "2026-12-28T21:00:38Z",
       "thumbnail": "https://i.ytimg.com/vi/LEbwVauZ4tA/hqdefault.jpg",
-      "category": "News",
+      "category": "Interviews",
       "url": "https://www.youtube.com/watch?v=LEbwVauZ4tA",
       "embedUrl": "https://www.youtube-nocookie.com/embed/LEbwVauZ4tA",
-      "source": "YouTube"
-    },
-    {
-      "id": "F9M1L_QW7uw",
-      "title": "The Kings Spelled SpongeBob Wrong on Their Own Giveaway 😳 #Shorts",
-      "description": "The Sacramento Kings handed the first 7000 fans at SpongeBob Night a cooler bag that reads \"SpongeBo SquarePants.",
-      "channelTitle": "Elon",
-      "publishedAt": "2026-12-28T20:48:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/F9M1L_QW7uw/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=F9M1L_QW7uw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/F9M1L_QW7uw",
-      "source": "YouTube"
-    },
-    {
-      "id": "UfzJlAIPl0Q",
-      "title": "Philadelphia 76ers vs Sacramento Kings | December 29, 2026 | Full Game | Regular Season NBA2K7",
-      "description": "nba #lebronjames #zachlavine Witness an intense NBA2K27 Regular Season matchup as the Philadelphia 76ers face the ...",
-      "channelTitle": "KaTangos TV",
-      "publishedAt": "2026-12-28T20:19:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/UfzJlAIPl0Q/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=UfzJlAIPl0Q",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/UfzJlAIPl0Q",
       "source": "YouTube"
     },
     {
@@ -673,18 +817,6 @@
       "source": "YouTube"
     },
     {
-      "id": "UxSBVihcGLY",
-      "title": "JAZZ HOLD OFF KINGS 122-117! George 21 Points &amp; 14 Assists #Shorts",
-      "description": "HELD ON LATE! Keyonte George recorded 21 points and 14 assists as the Utah Jazz beat the Sacramento Kings 122-117 on ...",
-      "channelTitle": "Atlas Football",
-      "publishedAt": "2026-12-28T18:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/UxSBVihcGLY/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=UxSBVihcGLY",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/UxSBVihcGLY",
-      "source": "YouTube"
-    },
-    {
       "id": "jWpg6piFGMw",
       "title": "The Kings Gave Him Away For Nothing. Now He Starts For The Best Team In The East",
       "description": "In September 2023, the Sacramento Kings waived Neemias Queta. Today he is the starting center of the Boston Celtics, the best ...",
@@ -694,18 +826,6 @@
       "category": "News",
       "url": "https://www.youtube.com/watch?v=jWpg6piFGMw",
       "embedUrl": "https://www.youtube-nocookie.com/embed/jWpg6piFGMw",
-      "source": "YouTube"
-    },
-    {
-      "id": "ckgweHzAuw0",
-      "title": "Михайлюк реалізував усі кидки проти «Кінгз»",
-      "description": "Михайлюк реалізував усі кидки проти «Кінгз». Фрагмент випуску «Лінії подій» за 28 грудня 2026 року. Повний випуск ...",
-      "channelTitle": "Лінія подій",
-      "publishedAt": "2026-12-28T14:05:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/ckgweHzAuw0/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=ckgweHzAuw0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ckgweHzAuw0",
       "source": "YouTube"
     },
     {
@@ -733,75 +853,15 @@
       "source": "YouTube"
     },
     {
-      "id": "Ie0--UllkX8",
-      "title": "Curry Got Hurt, Then Yaxel Lendeborg Took Over, NBA Highlights Today",
-      "description": "NBA highlights today: Steph Curry hurt his knee, and rookie Yaxel Lendeborg saved the Warriors. Down four in the last minute, ...",
-      "channelTitle": "FullCourt",
-      "publishedAt": "2026-12-28T09:43:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ie0--UllkX8/hqdefault.jpg",
+      "id": "E8OGF-WaiM8",
+      "title": "Cam Thomas 18 pts 4 asts vs Kings 26/27 season",
+      "description": "Go to https://BallHoggloves.com Ball Hog Gloves You are watching my videos with music because of copyrights. Sorry for ...",
+      "channelTitle": "ZH Highlights",
+      "publishedAt": "2026-12-28T10:25:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/E8OGF-WaiM8/hqdefault.jpg",
       "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=Ie0--UllkX8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Ie0--UllkX8",
-      "source": "YouTube"
-    },
-    {
-      "id": "OIckjDDUqsQ",
-      "title": "Best 60 Seconds Highlights Jazz vs Sacramento Kings   December 27, 2026   NBA Season",
-      "description": "nbahighlights #nba #gametimehighlights #best60secondshighlights This video was edited to follow youtube's fair use guidelines: ...",
-      "channelTitle": "Best 60 Seconds Highlights ",
-      "publishedAt": "2026-12-28T09:29:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/OIckjDDUqsQ/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=OIckjDDUqsQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/OIckjDDUqsQ",
-      "source": "YouTube"
-    },
-    {
-      "id": "D8bw0ZKrG6I",
-      "title": "3 Seconds Left, One-Point Game, and the Ref Drops His Whistle",
-      "description": "The whistle hits the floor, the play stops, and everybody has to do it again. Jazz at Kings, Dec. 27, 2026. #NBA #Jazz #Shorts NBA ...",
-      "channelTitle": "Missed The Game",
-      "publishedAt": "2026-12-28T07:22:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/D8bw0ZKrG6I/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=D8bw0ZKrG6I",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/D8bw0ZKrG6I",
-      "source": "YouTube"
-    },
-    {
-      "id": "kPeaU1SBGb4",
-      "title": "At 10, He Typed His Dad&#39;s Name Into YouTube. He Had No Idea",
-      "description": "Domantas Sabonis told ESPN about the day he found his father, Arvydas Sabonis, on YouTube. Jazz at Kings, Dec. 27, 2026.",
-      "channelTitle": "Missed The Game",
-      "publishedAt": "2026-12-28T07:22:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/kPeaU1SBGb4/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=kPeaU1SBGb4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/kPeaU1SBGb4",
-      "source": "YouTube"
-    },
-    {
-      "id": "lNZAVlAZ7Ko",
-      "title": "His Dad Interviewed Him in the Car After Little League. With a Mic",
-      "description": "Zach LaVine told Bulls.com how his dad got him ready for the NBA. In the third quarter, he threw one in from the other end of the ...",
-      "channelTitle": "Missed The Game",
-      "publishedAt": "2026-12-28T07:21:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/lNZAVlAZ7Ko/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=lNZAVlAZ7Ko",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/lNZAVlAZ7Ko",
-      "source": "YouTube"
-    },
-    {
-      "id": "m1cOZp_ecvI",
-      "title": "NBA&#39;s Nightly Recap | December 27, 2026",
-      "description": "0:00 Timberwolves at Warriors 2:24 76ers at Clippers 4:24 Hornets at Heat 6:09 Nets at Knicks 7:55 Trail Blazers at Pistons 9:47 ...",
-      "channelTitle": "NBA",
-      "publishedAt": "2026-12-28T06:08:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/m1cOZp_ecvI/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=m1cOZp_ecvI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/m1cOZp_ecvI",
+      "url": "https://www.youtube.com/watch?v=E8OGF-WaiM8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/E8OGF-WaiM8",
       "source": "YouTube"
     },
     {
@@ -817,42 +877,6 @@
       "source": "YouTube"
     },
     {
-      "id": "Sb4oqeNPXvY",
-      "title": "Kings make CRUCIAL ERRORS down the stretch, fall to Utah Jazz in a close one",
-      "description": "Kings make it a ballgame against the Jazz, but come up short on a couple of errors down the stretch. Plus, we got to see a ...",
-      "channelTitle": "Locked On Kings (Sacramento)",
-      "publishedAt": "2026-12-28T04:30:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/Sb4oqeNPXvY/hqdefault.jpg",
-      "category": "News",
-      "url": "https://www.youtube.com/watch?v=Sb4oqeNPXvY",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Sb4oqeNPXvY",
-      "source": "YouTube"
-    },
-    {
-      "id": "pwuvkf31s1U",
-      "title": "Rio Grande Valley Vipers vs. Santa Cruz Warriors - Game Highlights (12/27/2026)",
-      "description": "The NBA G League is the NBA's official minor league. Fans can get a glimpse at the players, coaches and officials competing to ...",
-      "channelTitle": "NBA G League",
-      "publishedAt": "2026-12-28T04:27:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/pwuvkf31s1U/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=pwuvkf31s1U",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/pwuvkf31s1U",
-      "source": "YouTube"
-    },
-    {
-      "id": "EfVsQ6laXBg",
-      "title": "Attack on full display | Sacramento Kings vs Utah Jazz | NBA Highlights",
-      "description": "NBA 2026-27 | 2026-12-27 | Golden 1 Center Sacramento Kings vs Utah Jazz. Spoilers below. Every made basket and free throw ...",
-      "channelTitle": "Best Most Last",
-      "publishedAt": "2026-12-28T03:44:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/EfVsQ6laXBg/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=EfVsQ6laXBg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/EfVsQ6laXBg",
-      "source": "YouTube"
-    },
-    {
       "id": "GN390YbaMVU",
       "title": "Mike Woodson, Kings players assess close loss to Jazz | NBC Sports California",
       "description": "Mike Woodson, Darius Acuff Jr. and other Kings players speak to the media after Sacramento's loss to the Utah Jazz on Sunday at ...",
@@ -862,18 +886,6 @@
       "category": "Interviews",
       "url": "https://www.youtube.com/watch?v=GN390YbaMVU",
       "embedUrl": "https://www.youtube-nocookie.com/embed/GN390YbaMVU",
-      "source": "YouTube"
-    },
-    {
-      "id": "UG39ddaqZ1s",
-      "title": "Utah Jazz vs Sacramento Kings Full Game Highlights - December 27, 2026 | NBA Season",
-      "description": "Utah Jazz vs Sacramento Kings Full Game Highlights - December 27, 2026 | NBA Season Interested in Kalshi? Eligible new users ...",
-      "channelTitle": "The CCB Network",
-      "publishedAt": "2026-12-28T03:26:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/UG39ddaqZ1s/hqdefault.jpg",
-      "category": "Highlights",
-      "url": "https://www.youtube.com/watch?v=UG39ddaqZ1s",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/UG39ddaqZ1s",
       "source": "YouTube"
     },
     {
@@ -1015,7 +1027,7 @@
       "channelTitle": "Dallas Sports Journal",
       "publishedAt": "2026-12-24T18:42:39Z",
       "thumbnail": "https://i.ytimg.com/vi/Ec9kyIJJVMw/hqdefault.jpg",
-      "category": "Interviews",
+      "category": "Fan Reactions",
       "url": "https://www.youtube.com/watch?v=Ec9kyIJJVMw",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Ec9kyIJJVMw",
       "source": "YouTube"
@@ -1198,18 +1210,6 @@
       "category": "Fan Reactions",
       "url": "https://www.youtube.com/watch?v=pfo_eb5Tj8M",
       "embedUrl": "https://www.youtube-nocookie.com/embed/pfo_eb5Tj8M",
-      "source": "YouTube"
-    },
-    {
-      "id": "2Uk8MkNVif4",
-      "title": "Dallas Mavericks vs. Sacramento Kings - LIVE Score, Play-By-Play, Highlights &amp; More",
-      "description": "Join Marcel Martin of Mavs Insider HQ LIVE as Cooper Flagg and the Dallas Mavericks take on Darius Acuff and the Sacramento ...",
-      "channelTitle": "Mavs Insider HQ",
-      "publishedAt": "2026-12-24T06:32:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/2Uk8MkNVif4/hqdefault.jpg",
-      "category": "Fan Reactions",
-      "url": "https://www.youtube.com/watch?v=2Uk8MkNVif4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/2Uk8MkNVif4",
       "source": "YouTube"
     }
   ]
